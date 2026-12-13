@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Кафе ГРАДУС — Макеевка | Арзу FOOD'S READY</title>
+<meta name="description" content="Кафе Градус в Макеевке. Кухня, бар, кофе и десерты. Ежедневно 10:00–22:00. Заказ по телефону +7 (949) 026-52-67 или ВКонтакте.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Nunito:wght@700;800;900&family=Russo+One&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<script src="photos.js" onerror="window.__noPhotos=1"></script>
+<style>
+:root{
+  --roast:#2b1a0d; --roast-2:#3d2716; --copper:#c26a12; --amber:#e0871f; --gold:#f0b93b;
+  --ember:#a8380f; --cran:#c02a3f; --ice:#7fc9e8; --ice-2:#3f9dc4; --pine:#2f7d52; --moss:#5c8f3f;
+  --vk:#4c75a3; --vk-2:#33567c;
+  --bg:#fbf3e6; --bg-2:#f1e3cb; --surface:#fffdf8; --surface-2:#f6ecdb; --scrim:rgba(30,18,8,.66);
+  --ink:#2b1a0d; --ink-2:#7a5a3a; --line:rgba(122,90,58,.2);
+  --nav:rgba(251,243,230,.94);
+  --sh:0 12px 32px rgba(70,40,15,.13); --sh-h:0 22px 54px rgba(224,135,31,.3);
+  --tr:.4s cubic-bezier(.4,0,.2,1);
+}
+[data-theme="night"]{
+  --roast:#0e0904; --roast-2:#1a1108; --copper:#e0871f; --amber:#f0a63c; --gold:#ffcf6b;
+  --ember:#d1552a; --cran:#e0455c; --ice:#9ad9f2; --ice-2:#5fb8d8; --pine:#46a06e; --moss:#7cb356;
+  --vk:#5d87b8; --vk-2:#41678f;
+  --bg:#150e08; --bg-2:#1f150c; --surface:#241a11; --surface-2:#2f2117; --scrim:rgba(6,4,2,.78);
+  --ink:#f6e9d6; --ink-2:#c0a17d; --line:rgba(255,207,107,.18);
+  --nav:rgba(21,14,8,.94);
+  --sh:0 12px 32px rgba(0,0,0,.55); --sh-h:0 22px 54px rgba(240,166,60,.32);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Montserrat',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden;transition:background var(--tr),color var(--tr)}
+body.lock{overflow:hidden}
+h1,h2,h3,h4{font-family:'Russo One',sans-serif;font-weight:400;line-height:1.16;letter-spacing:.4px}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font-family:inherit}
+img{display:block;max-width:100%}
+::selection{background:var(--amber);color:#fff}
+::-webkit-scrollbar{width:12px;height:12px}
+::-webkit-scrollbar-track{background:var(--surface-2);border-radius:8px}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--amber),var(--ember));border-radius:8px;border:3px solid var(--surface-2)}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--gold),var(--copper))}
+::-webkit-scrollbar-corner{background:var(--surface-2)}
+*{scrollbar-width:thin;scrollbar-color:var(--amber) var(--surface-2)}
+
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-4;background:
+ radial-gradient(circle at 8% 10%,rgba(240,185,59,.22),transparent 44%),
+ radial-gradient(circle at 92% 16%,rgba(168,56,15,.17),transparent 46%),
+ radial-gradient(circle at 74% 92%,rgba(63,157,196,.14),transparent 48%),
+ radial-gradient(circle at 20% 84%,rgba(47,125,82,.1),transparent 44%),
+ linear-gradient(168deg,var(--bg) 0%,var(--bg-2) 100%);transition:background 1s ease}
+#weave{position:fixed;inset:0;width:100%;height:100%;z-index:-3;pointer-events:none;opacity:.4;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76'%3E%3Cg fill='none' stroke='%23a8763f' stroke-opacity='.17' stroke-width='1'%3E%3Cpath d='M38 6v64M6 38h64'/%3E%3Ccircle cx='38' cy='38' r='10'/%3E%3Cpath d='M28 28l20 20M48 28L28 48'/%3E%3C/g%3E%3C/svg%3E")}
+#grain{position:fixed;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none;opacity:.055;mix-blend-mode:multiply;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='170' height='170' filter='url(%23n)'/%3E%3C/svg%3E")}
+#snow{position:fixed;top:0;left:0;width:100%;height:100%;z-index:820;pointer-events:none;display:block}
+
+#intro{position:fixed;inset:0;width:100%;height:100%;z-index:9999;background:linear-gradient(158deg,#f8f1e3,#e9dbc2);transition:opacity .9s ease,visibility .9s}
+#intro.gone{opacity:0;visibility:hidden}
+#introSnow{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;display:block}
+.iw{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:min(266px,62vw);z-index:2}
+.iw .lg{width:100%;opacity:0;transform:scale(.92);animation:iIn 1.15s cubic-bezier(.2,.85,.3,1) .2s forwards}
+.iw .lg svg{display:block;width:100%;height:auto}
+@keyframes iIn{to{opacity:1;transform:none}}
+.iw .tx{position:absolute;top:100%;left:50%;transform:translateX(-50%);width:100vw;max-width:520px;text-align:center;padding:0 16px}
+.iw .t1{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(1.1rem,4vw,1.7rem);color:#6b4226;margin-top:16px;opacity:0;transform:translateY(14px);animation:iUp .8s ease 1.25s forwards}
+.iw .t2{font-size:clamp(.66rem,2.2vw,.82rem);letter-spacing:3.4px;text-transform:uppercase;color:#8a6a48;margin-top:6px;opacity:0;transform:translateY(14px);animation:iUp .8s ease 1.8s forwards}
+@keyframes iUp{to{opacity:1;transform:none}}
+#skip{position:absolute;right:18px;bottom:18px;z-index:4;padding:10px 22px;border-radius:40px;border:1px solid rgba(107,66,38,.3);background:rgba(255,255,255,.74);color:#4a2c1a;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:var(--tr)}
+#skip:hover{background:var(--ember);color:#fff;border-color:transparent}
+
+#corner{position:fixed;left:15px;bottom:15px;z-index:860;width:82px;cursor:pointer;transition:var(--tr);filter:drop-shadow(0 10px 24px rgba(70,40,15,.32));opacity:0;animation:iUp .7s ease .5s forwards}
+#corner:hover{transform:translateY(-5px) scale(1.06)}
+#corner svg{display:block;width:100%;height:auto}
+
+header{position:fixed;top:0;left:0;width:100%;z-index:900;background:var(--nav);backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid var(--line);transition:var(--tr)}
+header.mini{box-shadow:0 8px 26px rgba(70,40,15,.18)}
+.nav{max-width:1360px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:11px}
+header.mini .nav{padding:7px 20px}
+.brand{display:flex;align-items:center;gap:10px;cursor:pointer;transition:var(--tr);flex-shrink:0}
+.brand:hover{transform:scale(1.03)}
+.brand .bl{width:40px;flex-shrink:0}
+.brand .bl svg{display:block;width:100%;height:auto}
+.brand b{font-family:'Russo One',sans-serif;font-size:22px;color:var(--amber);letter-spacing:2px;line-height:1;display:block}
+.brand i{display:block;font-style:normal;font-size:7px;letter-spacing:2.6px;text-transform:uppercase;color:var(--ink-2);margin-top:2px}
+.links{display:flex;gap:20px;list-style:none;margin-left:auto}
+.links a{font-size:11.5px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;cursor:pointer;position:relative;padding:4px 0;transition:color var(--tr);white-space:nowrap}
+.links a::after{content:'';position:absolute;left:0;bottom:-3px;height:2px;width:0;background:linear-gradient(90deg,var(--amber),var(--gold));transition:width var(--tr)}
+.links a:hover,.links a.on{color:var(--amber)}
+.links a:hover::after,.links a.on::after{width:100%}
+.links a.cta{padding:8px 17px;border-radius:30px;background:linear-gradient(135deg,var(--amber),var(--ember));color:#fff;letter-spacing:1.2px}
+.links a.cta::after{display:none}
+.links a.cta:hover{color:#fff;transform:translateY(-2px);box-shadow:var(--sh-h)}
+.nb{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:16px;cursor:pointer;display:grid;place-items:center;transition:var(--tr);position:relative;flex-shrink:0}
+.nb:hover{transform:translateY(-2px);border-color:var(--amber)}
+.nb.ice{background:linear-gradient(135deg,var(--ice),var(--ice-2));border-color:transparent;color:#062a38;box-shadow:0 0 0 3px rgba(127,201,232,.26),0 8px 20px rgba(63,157,196,.34)}
+.nb.off{opacity:.42;filter:grayscale(.75)}
+.nb.off::after{content:'';position:absolute;left:8px;right:8px;top:50%;height:2px;background:currentColor;transform:rotate(-45deg);border-radius:2px}
+.nb.vkn{background:linear-gradient(135deg,var(--vk),var(--vk-2));border-color:transparent;color:#fff}
+.nb.vkn:hover{box-shadow:0 12px 26px rgba(76,117,163,.42)}
+#cc{position:absolute;top:-5px;right:-5px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:var(--cran);color:#fff;font-size:10.5px;font-weight:800;line-height:20px;text-align:center;display:none}
+#cc.show{display:block;animation:pop .34s cubic-bezier(.2,1.7,.4,1)}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+.bg{display:none;flex-direction:column;gap:5px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--surface);cursor:pointer;align-items:center;justify-content:center;flex-shrink:0}
+.bg i{width:18px;height:2px;background:var(--ink);border-radius:2px;transition:var(--tr)}
+.bg.on i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.bg.on i:nth-child(2){opacity:0}
+.bg.on i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+.page{display:none;min-height:100vh}
+.page.on{display:block;animation:pg .5s ease}
+@keyframes pg{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.wrap{max-width:1360px;margin:0 auto;padding:0 20px}
+.sec{padding:110px 0 82px}
+.head{text-align:center;margin-bottom:38px}
+.tag{display:inline-block;font-size:10px;font-weight:800;letter-spacing:3.4px;text-transform:uppercase;color:var(--amber);margin-bottom:10px;padding:7px 18px;border:1px solid var(--amber);border-radius:30px}
+.h2{font-size:clamp(1.8rem,4.7vw,3rem);margin-bottom:10px}
+.h2 em{font-family:'Playfair Display',serif;font-style:italic;color:var(--amber)}
+.sub{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(1rem,2.2vw,1.2rem);color:var(--ink-2);max-width:640px;margin:0 auto}
+
+.hero{min-height:100svh;position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:124px 20px 60px;overflow:hidden;background:#1a1008}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.hero-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease;animation:hz 26s ease-in-out infinite alternate}
+.hero-bg img.ok{opacity:1}
+@keyframes hz{from{transform:scale(1.04)}to{transform:scale(1.14)}}
+.hero-bg .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,.76),rgba(20,12,6,.5) 40%,rgba(20,12,6,.92))}
+[data-theme="night"] .hero-bg .veil{background:linear-gradient(180deg,rgba(8,5,2,.88),rgba(8,5,2,.64) 40%,rgba(8,5,2,.95))}
+.hero-bg .glow{position:absolute;top:-15%;left:-15%;width:130%;height:130%;background:radial-gradient(circle at 22% 30%,rgba(240,185,59,.3),transparent 46%),radial-gradient(circle at 78% 66%,rgba(168,56,15,.26),transparent 48%);animation:drift 16s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(-2%,-1%)}to{transform:translate(2%,2%)}}
+.hero-in{position:relative;z-index:2;max-width:900px;color:#fdf3e4}
+.hero .hlogo{width:min(172px,40vw);margin:0 auto 16px;filter:drop-shadow(0 12px 30px rgba(0,0,0,.6));animation:iIn 1s cubic-bezier(.2,.85,.3,1) .15s backwards}
+.hero .hlogo svg{display:block;width:100%;height:auto}
+.hero h1{font-size:clamp(2.6rem,11vw,6.2rem);letter-spacing:7px;margin-bottom:10px;text-shadow:0 6px 26px rgba(0,0,0,.7)}
+.hero .sl{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(1.02rem,3vw,1.55rem);color:var(--gold);margin-bottom:12px}
+.hero p{font-size:clamp(.94rem,2.2vw,1.08rem);color:rgba(253,243,228,.9);max-width:580px;margin:0 auto 26px}
+.hb{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:15px 30px;border-radius:50px;font-size:11.5px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;cursor:pointer;border:2px solid transparent;background:linear-gradient(135deg,var(--amber),var(--ember));color:#fff;transition:var(--tr);position:relative;overflow:hidden}
+.btn::before{content:'';position:absolute;top:0;left:-120%;width:55%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.42),transparent);transition:left .7s ease}
+.btn:hover::before{left:130%}
+.btn:hover{transform:translateY(-3px);box-shadow:var(--sh-h)}
+.btn.gold{background:linear-gradient(135deg,var(--gold),var(--amber));color:#3a2410;border-color:rgba(255,255,255,.3);font-size:12.5px;padding:17px 34px}
+.btn.gold:hover{box-shadow:0 22px 54px rgba(240,185,59,.45)}
+.btn.gh{background:transparent;border-color:rgba(253,243,228,.44);color:#fdf3e4}
+.btn.gh:hover{border-color:var(--gold);color:var(--gold)}
+.btn.ol{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn.ol:hover{border-color:var(--amber);color:var(--amber)}
+.btn.vkb{background:linear-gradient(135deg,var(--vk),var(--vk-2))}
+.btn.vkb:hover{box-shadow:0 20px 46px rgba(76,117,163,.44)}
+.btn.sm{padding:10px 18px;font-size:10px}
+.btn.w{width:100%}
+.hero-note{margin-top:16px;font-size:.8rem;color:rgba(253,243,228,.68);position:relative;z-index:2}
+.strip{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.chip{padding:9px 16px;border-radius:30px;background:rgba(255,253,248,.14);border:1px solid rgba(253,243,228,.26);backdrop-filter:blur(8px);font-size:11.5px;font-weight:700;color:#fdf3e4;display:flex;align-items:center;gap:7px;transition:var(--tr)}
+a.chip:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+.chip.hot{background:linear-gradient(135deg,rgba(240,185,59,.32),rgba(168,56,15,.26));border-color:var(--gold);color:var(--gold);font-weight:800}
+.chip.vkc{background:linear-gradient(135deg,rgba(76,117,163,.4),rgba(51,86,124,.3));border-color:rgba(154,190,225,.5)}
+
+.orderbar{position:relative;border-radius:24px;padding:clamp(22px,4vw,34px);background:
+ radial-gradient(circle at 12% 20%,rgba(240,185,59,.2),transparent 48%),
+ radial-gradient(circle at 88% 80%,rgba(192,42,63,.16),transparent 50%),
+ linear-gradient(140deg,var(--roast),var(--roast-2) 58%,#170e06);
+ color:#f6e9d6;border:1px solid rgba(240,185,59,.26);box-shadow:0 24px 60px rgba(43,26,13,.36);
+ display:grid;grid-template-columns:1.4fr 1fr;gap:26px;align-items:center;overflow:hidden}
+.orderbar::before{content:'';position:absolute;inset:0;opacity:.12;pointer-events:none;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='none' stroke='%23f0b93b' stroke-width='1'%3E%3Ccircle cx='30' cy='30' r='14'/%3E%3Cpath d='M30 6v48M6 30h48'/%3E%3C/g%3E%3C/svg%3E")}
+.orderbar>*{position:relative;z-index:2}
+.orderbar .tag{color:var(--gold);border-color:var(--gold)}
+.orderbar h3{font-size:clamp(1.4rem,3.6vw,2.1rem);color:#fff;margin-bottom:9px}
+.orderbar h3 em{font-family:'Playfair Display',serif;font-style:italic;color:var(--gold)}
+.orderbar p{font-size:.9rem;color:rgba(246,233,214,.82);margin-bottom:18px;max-width:460px}
+.ob-btns{display:flex;gap:11px;flex-wrap:wrap}
+.ob-phone{text-align:center;padding:22px 18px;border-radius:18px;background:rgba(0,0,0,.3);border:1px solid rgba(240,185,59,.26);backdrop-filter:blur(6px)}
+.ob-phone .l{font-size:9.5px;letter-spacing:2.2px;text-transform:uppercase;color:rgba(246,233,214,.62);margin-bottom:8px}
+.ob-phone a.num{display:block;font-family:'Russo One',sans-serif;font-size:clamp(1.25rem,4.4vw,1.75rem);color:var(--gold);margin-bottom:12px;transition:var(--tr)}
+.ob-phone a.num:hover{color:#fff;transform:scale(1.04)}
+
+.hits{display:grid;grid-template-columns:repeat(auto-fit,minmax(232px,1fr));gap:18px}
+.hit{position:relative;border-radius:20px;overflow:hidden;height:270px;box-shadow:var(--sh);cursor:pointer;transition:var(--tr);border:1px solid var(--line);background:linear-gradient(135deg,var(--copper),var(--ember))}
+.hit:hover{transform:translateY(-8px);box-shadow:var(--sh-h);border-color:var(--amber)}
+.hit img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.hit:hover img{transform:scale(1.09)}
+.hit .em{position:absolute;inset:0;display:grid;place-items:center;font-size:64px;color:#fff;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.hit .ov{position:absolute;inset:0;background:linear-gradient(180deg,transparent 34%,rgba(24,14,6,.9));z-index:2}
+.hit .tx{position:absolute;left:0;right:0;bottom:0;padding:18px;z-index:3;color:#fdf3e4}
+.hit .tx b{display:block;font-family:'Russo One',sans-serif;font-size:1.02rem;margin-bottom:4px;line-height:1.2}
+.hit .tx span{font-size:.78rem;color:rgba(253,243,228,.76);display:block;margin-bottom:8px}
+.hit .tx u{text-decoration:none;font-family:'Russo One',sans-serif;color:var(--gold);font-size:1.05rem}
+.hit .fl{position:absolute;top:12px;left:12px;z-index:3;padding:5px 12px;border-radius:20px;background:linear-gradient(135deg,var(--cran),var(--ember));color:#fff;font-size:9px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase}
+
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(224px,1fr));gap:18px}
+.feat{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px 20px;text-align:center;box-shadow:var(--sh);transition:var(--tr)}
+.feat:hover{transform:translateY(-8px);border-color:var(--amber);box-shadow:var(--sh-h)}
+.feat.vkf:hover{border-color:var(--vk)}
+.feat .ic{font-size:34px;display:block;margin-bottom:10px}
+.feat h4{font-size:1rem;color:var(--amber);margin-bottom:6px}
+.feat.vkf h4{color:var(--vk)}
+.feat p{font-size:.83rem;color:var(--ink-2)}
+
+.winter{position:relative;border-radius:26px;overflow:hidden;padding:clamp(24px,4.6vw,44px);background:
+ radial-gradient(circle at 14% 16%,rgba(127,201,232,.26),transparent 46%),
+ radial-gradient(circle at 86% 78%,rgba(240,185,59,.22),transparent 48%),
+ linear-gradient(150deg,#0c2334,#17405a 50%,#091a28);
+ color:#eef6fb;box-shadow:0 24px 64px rgba(10,30,45,.42);border:1px solid rgba(127,201,232,.28)}
+.winter .tag{color:var(--ice);border-color:var(--ice)}
+.winter h2{font-size:clamp(1.65rem,4.5vw,2.7rem);color:#fff;margin-bottom:9px;text-align:center}
+.winter h2 em{font-family:'Playfair Display',serif;font-style:italic;color:var(--ice)}
+.winter .ws{text-align:center;font-family:'Playfair Display',serif;font-style:italic;color:rgba(238,246,251,.84);max-width:620px;margin:0 auto 24px;font-size:clamp(.96rem,2.2vw,1.16rem)}
+.wcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(212px,1fr));gap:15px;position:relative;z-index:2}
+.wcard{background:rgba(6,20,32,.46);border:1px solid rgba(127,201,232,.26);border-radius:18px;padding:21px 17px;transition:var(--tr);backdrop-filter:blur(4px);cursor:pointer}
+.wcard:hover{transform:translateY(-6px);border-color:var(--ice);background:rgba(6,20,32,.64)}
+.wcard .ic{font-size:29px;display:block;margin-bottom:8px}
+.wcard h4{font-size:.98rem;color:var(--ice);margin-bottom:5px}
+.wcard p{font-size:.81rem;color:rgba(238,246,251,.78)}
+.wdrift{position:absolute;left:0;right:0;bottom:-1px;height:46px;z-index:1;pointer-events:none}
+.wdrift svg{display:block;width:100%;height:100%}
+
+.tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin-bottom:15px}
+.tab{padding:12px 21px;border-radius:40px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:11.5px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;cursor:pointer;transition:var(--tr);box-shadow:var(--sh)}
+.tab:hover{transform:translateY(-3px);border-color:var(--amber)}
+.tab.on{background:linear-gradient(135deg,var(--amber),var(--ember));color:#fff;border-color:transparent;box-shadow:var(--sh-h)}
+.stabs{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin-bottom:26px}
+.stab{padding:8px 15px;border-radius:30px;border:1px solid var(--line);background:transparent;color:var(--ink-2);font-size:11px;font-weight:700;cursor:pointer;transition:var(--tr)}
+.stab:hover{color:var(--amber);border-color:var(--amber)}
+.stab.on{background:var(--amber);border-color:var(--amber);color:#fff}
+.cat{display:none}.cat.on{display:block;animation:pg .38s ease}
+.sc{display:none}.sc.on{display:block;animation:pg .32s ease}
+.ch{font-family:'Playfair Display',serif;font-size:1.65rem;color:var(--amber);margin:0 0 17px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:20px;margin-bottom:36px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:19px;overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column;transition:var(--tr);opacity:0;transform:translateY(16px);animation:ci .5s forwards}
+@keyframes ci{to{opacity:1;transform:none}}
+.card:hover{transform:translateY(-8px);box-shadow:var(--sh-h);border-color:var(--amber)}
+.pic{position:relative;height:182px;overflow:hidden;background:linear-gradient(135deg,var(--surface-2),var(--bg-2))}
+.pic .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .55s ease,transform .8s ease;z-index:2}
+.pic .ph.ok{opacity:1}
+.card:hover .pic .ph.ok{transform:scale(1.08)}
+.pic .fb{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;z-index:1;background:linear-gradient(135deg,var(--copper),var(--ember));color:#fff}
+.pic .fb span{font-size:42px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.32))}
+.pic .fb small{font-size:8.5px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;opacity:.85;text-align:center;padding:0 10px}
+.pic .shim{position:absolute;inset:0;z-index:3;background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.22) 50%,transparent 80%);background-size:220% 100%;animation:shim 1.5s linear infinite;pointer-events:none}
+.pic.done .shim{display:none}
+@keyframes shim{from{background-position:180% 0}to{background-position:-80% 0}}
+.pic::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 58%,rgba(43,26,13,.3));pointer-events:none;z-index:4}
+.bdg{position:absolute;top:10px;left:10px;z-index:5;padding:5px 11px;border-radius:20px;background:rgba(43,26,13,.82);backdrop-filter:blur(5px);color:#fbf3e6;font-size:9px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase}
+.bdg.hot{background:linear-gradient(135deg,var(--cran),var(--ember))}
+.body{padding:15px 16px 16px;display:flex;flex-direction:column;flex:1;gap:8px}
+.row{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.nm{font-size:.98rem;font-weight:800;line-height:1.28}
+.pr{font-family:'Russo One',sans-serif;font-size:.93rem;color:var(--amber);white-space:nowrap}
+.ds{font-size:.77rem;color:var(--ink-2);line-height:1.5;flex:1}
+.mt{font-size:.65rem;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;color:var(--copper)}
+.add{margin-top:2px;width:100%;padding:10px;border-radius:12px;border:1px solid var(--amber);background:transparent;color:var(--amber);font-size:10.5px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;cursor:pointer;transition:var(--tr)}
+.add:hover{background:linear-gradient(135deg,var(--amber),var(--ember));color:#fff;border-color:transparent;transform:translateY(-2px)}
+.add.in{background:linear-gradient(135deg,var(--pine),#1c4b33);border-color:transparent;color:#fff}
+.notebar{max-width:780px;margin:0 auto 22px;padding:14px 18px;background:var(--surface);border:1px dashed var(--amber);border-radius:15px;font-size:.83rem;color:var(--ink-2);text-align:center}
+.notebar b{color:var(--amber);cursor:pointer;border-bottom:1px dashed var(--amber)}
+.notebar b:hover{color:var(--ember)}
+
+#ov{position:fixed;inset:0;width:100%;height:100%;background:var(--scrim);backdrop-filter:blur(4px);z-index:950;opacity:0;visibility:hidden;transition:var(--tr)}
+#ov.on{opacity:1;visibility:visible}
+#drawer{position:fixed;top:0;right:0;width:min(430px,100%);height:100dvh;background:var(--bg);border-left:1px solid var(--line);z-index:960;display:flex;flex-direction:column;transform:translateX(105%);visibility:hidden;transition:transform .44s cubic-bezier(.4,0,.2,1);box-shadow:-20px 0 60px rgba(0,0,0,.34)}
+#drawer.on{transform:none;visibility:visible}
+.dt{padding:17px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.dt h3{font-size:1.05rem;color:var(--amber)}
+.x{width:35px;height:35px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font-size:15px;transition:var(--tr);flex-shrink:0}
+.x:hover{background:var(--cran);color:#fff;border-color:transparent;transform:rotate(90deg)}
+.dl{flex:1;overflow-y:auto;padding:14px 17px;display:flex;flex-direction:column;gap:10px}
+.li{display:flex;gap:10px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:9px}
+.th{width:50px;height:50px;border-radius:10px;overflow:hidden;flex-shrink:0;position:relative;background:linear-gradient(135deg,var(--copper),var(--ember));display:grid;place-items:center;font-size:22px;color:#fff}
+.th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.li-i{flex:1;min-width:0}
+.li-n{font-size:.81rem;font-weight:700;line-height:1.25;margin-bottom:2px}
+.li-p{font-size:.76rem;color:var(--amber);font-weight:800}
+.qty{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.q{width:25px;height:25px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-size:14px;font-weight:800;line-height:1;transition:var(--tr)}
+.q:hover{background:var(--amber);color:#fff;border-color:transparent}
+.qn{min-width:18px;text-align:center;font-weight:800;font-size:.85rem}
+.empty{text-align:center;padding:44px 18px;color:var(--ink-2);margin:auto}
+.empty .e{font-size:46px;margin-bottom:12px;opacity:.45}
+.empty p{font-size:.86rem}
+.db{padding:15px 17px;border-top:1px solid var(--line);background:var(--surface);flex-shrink:0}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.tot b{font-family:'Russo One',sans-serif;font-size:1.45rem;color:var(--amber)}
+.db textarea{width:100%;min-height:56px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:.81rem;resize:vertical;margin-bottom:10px}
+.db textarea:focus{outline:none;border-color:var(--amber)}
+.clr{width:100%;margin-top:8px;padding:9px;border-radius:11px;border:1px solid var(--line);background:transparent;color:var(--ink-2);font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;cursor:pointer;transition:var(--tr)}
+.clr:hover{border-color:var(--cran);color:var(--cran)}
+.hint{font-size:.72rem;color:var(--ink-2);line-height:1.45;padding:9px 11px;background:var(--surface-2);border-radius:11px;border-left:3px solid var(--amber);margin-bottom:10px}
+
+.panel{max-width:840px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,4vw,36px);box-shadow:var(--sh)}
+.call{text-align:center;padding:26px 18px;border-radius:19px;background:linear-gradient(150deg,var(--bg),var(--surface-2));border:1px solid var(--line);margin-bottom:18px;position:relative;overflow:hidden}
+.call::before{content:'';position:absolute;top:-40%;left:-20%;width:70%;height:180%;background:radial-gradient(circle,rgba(240,185,59,.16),transparent 62%);pointer-events:none}
+.call .l{font-size:10px;letter-spacing:2.2px;text-transform:uppercase;color:var(--ink-2);margin-bottom:9px;position:relative}
+.call .num{font-family:'Russo One',sans-serif;font-size:clamp(1.4rem,5.4vw,2.15rem);color:var(--amber);display:block;margin-bottom:15px;position:relative;transition:var(--tr)}
+.call .num:hover{color:var(--ember);transform:scale(1.03)}
+.call .cbs{display:flex;gap:11px;justify-content:center;flex-wrap:wrap;position:relative}
+.free{display:flex;gap:13px;align-items:center;padding:16px 18px;border-radius:15px;background:var(--bg);border:1px dashed var(--line);margin-bottom:18px}
+.free .fi{font-size:27px;line-height:1;flex-shrink:0}
+.free p{font-size:.83rem;color:var(--ink-2);flex:1}
+.free p b{color:var(--ink)}
+.ol{display:flex;flex-direction:column;gap:9px;margin-bottom:15px}
+.or{display:flex;align-items:center;gap:11px;padding:11px 13px;background:var(--bg);border:1px solid var(--line);border-radius:13px}
+.or .th{width:44px;height:44px;font-size:20px}
+.or .n{flex:1;font-weight:700;font-size:.86rem;line-height:1.3}
+.or .qq{font-size:.75rem;color:var(--ink-2);white-space:nowrap}
+.or .ss{font-family:'Russo One',sans-serif;color:var(--amber);white-space:nowrap;font-size:.93rem}
+.osum{display:flex;justify-content:space-between;align-items:center;padding:16px 19px;border-radius:15px;background:linear-gradient(135deg,rgba(224,135,31,.16),rgba(240,185,59,.09));border:1px dashed var(--amber);margin-bottom:18px}
+.osum span{font-weight:700;color:var(--ink-2)}
+.osum b{font-family:'Russo One',sans-serif;font-size:clamp(1.55rem,5vw,2.15rem);color:var(--amber)}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:11px}
+.pb{display:flex;align-items:center;justify-content:center;gap:9px;padding:15px;border-radius:13px;font-size:11px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;cursor:pointer;border:none;color:#fff;transition:var(--tr)}
+.pb:hover{transform:translateY(-3px);box-shadow:var(--sh-h)}
+.pb.cp{background:linear-gradient(135deg,var(--amber),var(--ember))}
+.pb.vk{background:linear-gradient(135deg,var(--vk),var(--vk-2))}
+.pb.vk:hover{box-shadow:0 20px 46px rgba(76,117,163,.44)}
+.pb svg{width:19px;height:19px;flex-shrink:0}
+.big{width:100%;min-height:98px;padding:13px 15px;border-radius:13px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:.87rem;resize:vertical;margin-bottom:14px;transition:var(--tr)}
+.big:focus{outline:none;border-color:var(--amber);box-shadow:0 0 0 3px rgba(224,135,31,.15)}
+.lbl{display:block;font-size:10px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--amber);margin-bottom:7px}
+.lbl small{color:var(--ink-2);font-weight:600;letter-spacing:.3px;text-transform:none;font-size:10px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:14px;margin-top:26px}
+.step{background:var(--bg);border:1px solid var(--line);border-radius:15px;padding:18px;text-align:center;transition:var(--tr)}
+.step:hover{transform:translateY(-5px);border-color:var(--amber)}
+.step .n{width:32px;height:32px;margin:0 auto 9px;border-radius:50%;background:linear-gradient(135deg,var(--amber),var(--ember));color:#fff;display:grid;place-items:center;font-weight:900;font-size:.85rem}
+.step h4{font-size:.88rem;color:var(--amber);margin-bottom:4px}
+.step p{font-size:.77rem;color:var(--ink-2)}
+.saved{font-size:.75rem;color:var(--ink-2);text-align:center;margin-top:12px}
+
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(238px,1fr));gap:18px;margin-bottom:24px}
+.cc2{background:var(--surface);border:1px solid var(--line);border-radius:19px;padding:25px 20px;text-align:center;box-shadow:var(--sh);transition:var(--tr)}
+.cc2:hover{transform:translateY(-8px);border-color:var(--amber);box-shadow:var(--sh-h)}
+.cc2.vkc:hover{border-color:var(--vk);box-shadow:0 22px 54px rgba(76,117,163,.3)}
+.cc2 .i2{font-size:35px;display:block;margin-bottom:10px}
+.cc2 h3{font-size:1rem;color:var(--amber);margin-bottom:8px}
+.cc2.vkc h3{color:var(--vk)}
+.cc2 p{font-size:.83rem;color:var(--ink-2);margin-bottom:12px}
+.lnk{display:inline-flex;align-items:center;gap:7px;color:var(--amber);font-size:11px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;transition:gap var(--tr)}
+.lnk:hover{gap:13px}
+.lnk.vkl{color:var(--vk)}
+.vkbig{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:13px;border-radius:12px;background:linear-gradient(135deg,var(--vk),var(--vk-2));color:#fff;font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;transition:var(--tr);margin-bottom:10px}
+.vkbig:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(76,117,163,.42)}
+.vkbig svg{width:20px;height:20px;flex-shrink:0}
+.mapbox{border-radius:19px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh);height:410px;background:var(--surface-2)}
+.mapbox iframe{width:100%;height:100%;border:0;display:block}
+.mapfoot{display:flex;justify-content:space-between;align-items:center;gap:13px;flex-wrap:wrap;margin-top:14px;padding:15px 18px;background:var(--surface);border:1px solid var(--line);border-radius:15px}
+.mapfoot p{font-size:.83rem;color:var(--ink-2)}
+.faq{max-width:840px;margin:32px auto 0;display:grid;gap:10px}
+.qa{background:var(--surface);border:1px solid var(--line);border-radius:15px;overflow:hidden;transition:var(--tr)}
+.qa:hover{border-color:var(--amber)}
+.qa>button{width:100%;padding:15px 18px;background:transparent;border:none;color:var(--ink);font-size:.9rem;font-weight:700;text-align:left;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.qa>button i{font-style:normal;color:var(--amber);font-size:18px;transition:transform var(--tr);flex-shrink:0}
+.qa.open>button i{transform:rotate(45deg)}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .42s ease}
+.qa .ans p{padding:0 18px 16px;font-size:.84rem;color:var(--ink-2)}
+
+footer{background:var(--surface);border-top:1px solid var(--line);padding:42px 20px 22px;margin-top:32px}
+.fin{max-width:1360px;margin:0 auto;display:grid;grid-template-columns:1.7fr 1fr 1fr;gap:30px;margin-bottom:24px}
+.fb{display:flex;gap:14px;align-items:flex-start}
+.fb .fl{width:80px;flex-shrink:0}
+.fb .fl svg{display:block;width:100%;height:auto}
+.fb p{font-size:.81rem;color:var(--ink-2);max-width:320px;margin:7px 0 13px}
+.vkrow{display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border-radius:40px;background:linear-gradient(135deg,var(--vk),var(--vk-2));color:#fff;font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;transition:var(--tr)}
+.vkrow:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(76,117,163,.42)}
+.vkrow svg{width:19px;height:19px}
+.fc h4{font-size:10px;letter-spacing:2.1px;text-transform:uppercase;color:var(--amber);margin-bottom:12px}
+.fc ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.fc a,.fc li{font-size:.81rem;color:var(--ink-2);cursor:pointer;transition:var(--tr)}
+.fc a:hover{color:var(--amber);padding-left:5px}
+.fbot{max-width:1360px;margin:0 auto;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.73rem;color:var(--ink-2)}
+
+#toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,170%);z-index:1200;padding:13px 24px;border-radius:50px;background:linear-gradient(135deg,var(--amber),var(--ember));color:#fff;font-size:12px;font-weight:800;box-shadow:0 16px 40px rgba(0,0,0,.36);transition:transform .44s cubic-bezier(.2,1.4,.4,1);max-width:90vw;text-align:center}
+#toast.on{transform:translate(-50%,0)}
+#toast.ok{background:linear-gradient(135deg,var(--pine),#1c4b33)}
+#toast.vkt{background:linear-gradient(135deg,var(--vk),var(--vk-2))}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.vis{opacity:1;transform:none}
+
+@media(max-width:1000px){
+  .links{position:fixed;top:0;right:0;width:min(300px,84%);height:100dvh;background:var(--bg);border-left:1px solid var(--line);flex-direction:column;justify-content:center;align-items:center;gap:20px;transform:translateX(105%);visibility:hidden;transition:transform .44s cubic-bezier(.4,0,.2,1);z-index:940;box-shadow:-20px 0 60px rgba(0,0,0,.32)}
+  .links.on{transform:none;visibility:visible}
+  .links a{font-size:14px}
+  .links a.cta{padding:13px 26px;font-size:12.5px}
+  .bg{display:flex}
+  .fin{grid-template-columns:1fr;gap:22px}
+  #corner{width:58px;left:10px;bottom:10px}
+  .mapbox{height:320px}
+  .orderbar{grid-template-columns:1fr;gap:20px}
+}
+@media(max-width:640px){
+  .sec{padding:94px 0 58px}
+  .grid{grid-template-columns:1fr}
+  .nav{padding:9px 12px;gap:7px}
+  .brand .bl{width:32px}
+  .brand b{font-size:17px;letter-spacing:1.3px}
+  .brand i{font-size:6px;letter-spacing:1.8px}
+  .wrap{padding:0 13px}
+  .hero{padding:100px 13px 52px}
+  .hero h1{letter-spacing:4px}
+  .hb{flex-direction:column;width:100%}
+  .hb .btn{width:100%}
+  .nb{width:35px;height:35px;font-size:14px}
+  .bg{width:35px;height:35px}
+  .fb{flex-direction:column}
+  .iw{width:min(222px,60vw)}
+  .hit{height:230px}
+  .free{flex-direction:column;text-align:center}
+  .call .cbs{flex-direction:column}
+  .call .cbs .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body class="lock">
+
+<div id="bg"></div><div id="weave"></div><div id="grain"></div>
+<canvas id="snow"></canvas>
+
+<div id="intro">
+  <canvas id="introSnow"></canvas>
+  <div class="iw">
+    <div class="lg" id="iLogo"></div>
+    <div class="tx">
+      <div class="t1">Добро пожаловать в Градус</div>
+      <div class="t2">Арзу FOOD'S READY</div>
+    </div>
+  </div>
+  <button id="skip">Пропустить</button>
+</div>
+
+<div id="corner" title="Кафе Градус" onclick="go('home')"></div>
+
+<header id="hdr">
+  <div class="nav">
+    <div class="brand" onclick="go('home')">
+      <span class="bl" id="navLogo"></span>
+      <span><b>ГРАДУС</b><i>Арзу food's ready</i></span>
+    </div>
+    <ul class="links" id="links">
+      <li><a data-p="home" class="on" onclick="go('home')">Главная</a></li>
+      <li><a data-p="menu" onclick="go('menu')">Меню</a></li>
+      <li><a data-p="contacts" onclick="go('contacts')">Контакты</a></li>
+      <li><a class="cta" data-p="order" onclick="go('order')">🧾 Оформить заказ</a></li>
+    </ul>
+    <button class="nb ice" id="snowBtn" title="Снег: включён" aria-label="Переключить снег" aria-pressed="true">❄️</button>
+    <button class="nb" id="themeBtn" title="День / Вечер" aria-label="Переключить тему">🌙</button>
+    <a class="nb vkn" href="https://vk.ru/club226482177" target="_blank" rel="noopener" title="Мы ВКонтакте" aria-label="Группа ВКонтакте">
+      <svg viewBox="0 0 24 24" fill="currentColor" style="width:19px;height:19px"><path d="M12.8 17.2c-5.5 0-8.9-3.9-9-10.3h2.8c.1 4.7 2.2 6.7 3.8 7.1V6.9h2.7v4.1c1.6-.2 3.3-2 3.9-4.1h2.7c-.4 2.6-2.2 4.4-3.4 5.2 1.2.6 3.3 2.2 4.1 5.1h-3c-.6-2-2.2-3.5-4.3-3.7v3.7h-.3z"/></svg>
+    </a>
+    <button class="nb" id="cartBtn" title="Мой заказ" aria-label="Открыть заказ">🧾<span id="cc">0</span></button>
+    <button class="bg" id="burger" aria-label="Меню"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="home" class="page on">
+  <section class="hero">
+    <div class="hero-bg">
+      <img id="heroPh" alt="Интерьер кафе Градус" referrerpolicy="no-referrer" decoding="async">
+      <div class="veil"></div><div class="glow"></div>
+    </div>
+    <div class="hero-in">
+      <div class="hlogo" id="heroLogo"></div>
+      <h1>ГРАДУС</h1>
+      <p class="sl">Днём — спокойно. Вечером — атмосферно.</p>
+      <p>Авторская кухня, барная карта и кофе на свежеобжаренном зерне. Уютное место в Макеевке, где хочется задержаться.</p>
+      <div class="hb">
+        <button class="btn gold" onclick="go('order')">🧾 Оформить заказ →</button>
+        <button class="btn gh" onclick="go('menu')">Смотреть меню</button>
+      </div>
+      <p class="hero-note">Отмечать блюда в меню не обязательно — можно сразу позвонить или написать нам ВКонтакте</p>
+      <div class="strip">
+        <span class="chip hot">🕐 Ежедневно 10:00 – 22:00</span>
+        <span class="chip">📍 Макеевка</span>
+        <a class="chip" href="tel:+79490265267">📞 +7 (949) 026-52-67</a>
+        <a class="chip vkc" href="https://vk.ru/club226482177" target="_blank" rel="noopener">💙 ВКонтакте</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:40px;padding-bottom:0">
+    <div class="wrap">
+      <div class="orderbar rv">
+        <div>
+          <span class="tag">Заказ за минуту</span>
+          <h3>Хотите заказать? <em>Начните отсюда</em></h3>
+          <p>Никаких корзин и регистраций. Нажмите кнопку — там телефон управляющего, наша группа ВКонтакте и поле, где можно просто написать, что хотите.</p>
+          <div class="ob-btns">
+            <button class="btn gold" onclick="go('order')">Перейти к оформлению →</button>
+            <button class="btn gh" onclick="go('menu')">Сначала посмотреть меню</button>
+          </div>
+        </div>
+        <div class="ob-phone">
+          <div class="l">Управляющий · приём заказов</div>
+          <a class="num" href="tel:+79490265267">+7 (949) 026-52-67</a>
+          <a class="btn vkb sm w" href="https://vk.me/club226482177" target="_blank" rel="noopener">💙 Написать ВКонтакте</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="tag">Гости выбирают</span>
+        <h2 class="h2">Хиты <em>Градуса</em></h2>
+        <p class="sub">То, что заказывают чаще всего — нажмите на карточку, чтобы добавить в заказ</p>
+      </div>
+      <div class="hits rv" id="hits"></div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="winter rv">
+        <div style="position:relative;z-index:2;text-align:center"><span class="tag">❄ Зимний сезон</span></div>
+        <h2 style="position:relative;z-index:2">Тёплый <em>Градус</em> в холодный день</h2>
+        <p class="ws" style="position:relative;z-index:2">Снег на сайте идёт с первой секунды — его можно выключить кнопкой ❄️ в шапке. А согревающие напитки уже в меню.</p>
+        <div class="wcards">
+          <div class="wcard" data-w="tea|Чай с облепихой"><span class="ic">🍊</span><h4>Чай с облепихой</h4><p>Чёрный чай, облепиха, лимон. 500 мл — 200 ₽</p></div>
+          <div class="wcard" data-w="authortea|Имбирь-лимон"><span class="ic">🍋</span><h4>Имбирь-лимон</h4><p>Авторский чай с имбирём, лимоном и мёдом. 350 мл — 200 ₽</p></div>
+          <div class="wcard" data-w="coffee|Капучино"><span class="ic">☕</span><h4>Капучино</h4><p>Бархатная пенка, свежая обжарка. 100 мл — 150 ₽</p></div>
+          <div class="wcard" data-w="dumplings|Пельмени с уткой"><span class="ic">🥟</span><h4>Пельмени домашние</h4><p>Собственное производство, со сметаной. От 350 ₽</p></div>
+        </div>
+        <div class="wdrift"><svg viewBox="0 0 1200 46" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 30c92-14 152 5 242-3s142-17 232-8 152 19 252 10 172-20 252-11 152 17 222 12v16H0z" fill="rgba(240,250,255,.86)"/><path d="M0 38c112-10 172 3 262-2s162-11 252-5 162 13 252 6 162-13 242-6 122 9 192 5v9H0z" fill="#f4fbff"/></svg></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="tag">Три способа</span>
+        <h2 class="h2">Заказать — <em>проще простого</em></h2>
+        <p class="sub">Выбирайте, как удобнее: звонок, сообщение ВКонтакте или список из меню</p>
+      </div>
+      <div class="feats">
+        <div class="feat rv"><span class="ic">📞</span><h4>Просто позвоните</h4><p>Ничего отмечать не нужно — управляющий примет заказ по телефону</p></div>
+        <div class="feat vkf rv"><span class="ic">💙</span><h4>Напишите ВКонтакте</h4><p>Опишите заказ словами и отправьте в нашу группу</p></div>
+        <div class="feat rv"><span class="ic">🧮</span><h4>Или соберите список</h4><p>Кнопка «В заказ» в меню — сумма посчитается сама</p></div>
+        <div class="feat rv"><span class="ic">☕</span><h4>Забираете в кафе</h4><p>Готовый заказ ждёт вас — свежий и горячий</p></div>
+      </div>
+      <div style="text-align:center;margin-top:30px" class="rv">
+        <button class="btn" onclick="go('order')">Перейти к оформлению →</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<main id="menu" class="page">
+  <section class="sec">
+    <div class="wrap">
+      <div class="head">
+        <span class="tag">Наше меню</span>
+        <h2 class="h2">Вкусно и <em>по-домашнему</em></h2>
+        <p class="sub">Кухня, бар, напитки и десерты. Отмечайте позиции — сумма посчитается сама</p>
+      </div>
+      <div class="notebar">🧾 Отмечать блюда необязательно — можно сразу <b onclick="go('order')">перейти к оформлению</b> и просто позвонить или написать нам ВКонтакте.</div>
+      <div class="tabs" id="tabs"></div>
+      <div id="cats"></div>
+    </div>
+  </section>
+</main>
+
+<main id="order" class="page">
+  <section class="sec">
+    <div class="wrap">
+      <div class="head">
+        <span class="tag">Оформление заказа</span>
+        <h2 class="h2">Оформить <em>заказ</em></h2>
+        <p class="sub">Позвоните, напишите ВКонтакте или соберите список в меню — как удобнее</p>
+      </div>
+      <div class="panel">
+        <div class="call">
+          <div class="l">Самый быстрый способ · управляющий</div>
+          <a class="num" href="tel:+79490265267">+7 (949) 026-52-67</a>
+          <div class="cbs">
+            <a class="btn" href="tel:+79490265267">📞 Позвонить и заказать</a>
+            <button class="btn vkb" id="vkTop">💙 Написать ВКонтакте</button>
+          </div>
+        </div>
+
+        <div id="cartEmpty" class="free">
+          <span class="fi">🧾</span>
+          <p><b>Список из меню пуст — и это нормально.</b> Просто позвоните или опишите заказ словами ниже. А если хотите посчитать сумму — отметьте блюда в меню.</p>
+          <button class="btn ol sm" onclick="go('menu')">Открыть меню</button>
+        </div>
+
+        <div id="cartFull" style="display:none">
+          <div class="ol" id="oList"></div>
+          <div class="osum"><span>Итого по списку</span><b id="oSum">0 ₽</b></div>
+        </div>
+
+        <label class="lbl">Заказ своими словами <small>· необязательно, если позвоните</small></label>
+        <textarea class="big" id="oManual" placeholder="Например: два бургера Блэк Черри, картошка фри и два латте к 15:00..."></textarea>
+
+        <label class="lbl">Заметка к заказу</label>
+        <textarea class="big" id="oNote" style="min-height:72px" placeholder="Без сахара, со сметаной, столик у окна..."></textarea>
+
+        <div class="sg">
+          <button class="pb cp" id="copyBtn">📋 Скопировать заказ</button>
+          <button class="pb vk" id="vkSend">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.8 17.2c-5.5 0-8.9-3.9-9-10.3h2.8c.1 4.7 2.2 6.7 3.8 7.1V6.9h2.7v4.1c1.6-.2 3.3-2 3.9-4.1h2.7c-.4 2.6-2.2 4.4-3.4 5.2 1.2.6 3.3 2.2 4.1 5.1h-3c-.6-2-2.2-3.5-4.3-3.7v3.7h-.3z"/></svg>
+            Отправить ВКонтакте
+          </button>
+        </div>
+        <button class="clr" id="oClear" style="display:none">Очистить список из меню</button>
+        <p class="saved">💾 Список, текст заказа и заметка сохраняются в этом браузере</p>
+
+        <div class="steps">
+          <div class="step"><div class="n">1</div><h4>Заказали</h4><p>Звонок, ВК или список из меню</p></div>
+          <div class="step"><div class="n">2</div><h4>Подтвердили</h4><p>Управляющий уточнит детали</p></div>
+          <div class="step"><div class="n">3</div><h4>Приготовили</h4><p>Свежее и горячее, к вашему времени</p></div>
+          <div class="step"><div class="n">4</div><h4>Забрали</h4><p>Готовый заказ ждёт в кафе</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<main id="contacts" class="page">
+  <section class="sec">
+    <div class="wrap">
+      <div class="head">
+        <span class="tag">Контакты</span>
+        <h2 class="h2">Мы <em>на связи</em></h2>
+        <p class="sub">Бронь столов, банкеты и заказы — звоните или пишите ВКонтакте</p>
+      </div>
+      <div class="cg">
+        <div class="cc2"><span class="i2">📞</span><h3>Телефон</h3><p>Управляющий — заказы и бронь</p><a class="lnk" href="tel:+79490265267">+7 (949) 026-52-67 →</a></div>
+        <div class="cc2"><span class="i2">🕐</span><h3>Часы работы</h3><p>Ежедневно, без выходных<br><b style="color:var(--amber);font-size:1.12rem">10:00 – 22:00</b></p></div>
+        <div class="cc2 vkc"><span class="i2">💙</span><h3>ВКонтакте</h3><p>Новости, акции и сообщения — в нашей группе</p>
+          <a class="vkbig" href="https://vk.me/club226482177" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.8 17.2c-5.5 0-8.9-3.9-9-10.3h2.8c.1 4.7 2.2 6.7 3.8 7.1V6.9h2.7v4.1c1.6-.2 3.3-2 3.9-4.1h2.7c-.4 2.6-2.2 4.4-3.4 5.2 1.2.6 3.3 2.2 4.1 5.1h-3c-.6-2-2.2-3.5-4.3-3.7v3.7h-.3z"/></svg>
+            Написать в группу
+          </a>
+          <a class="lnk vkl" href="https://vk.ru/club226482177" target="_blank" rel="noopener">Открыть группу →</a>
+        </div>
+        <div class="cc2"><span class="i2">📍</span><h3>Адрес</h3><p>г. Макеевка<br>Кафе «Градус»</p><a class="lnk" href="https://yandex.ru/maps/org/kafe_gradus/21951038536/?ll=37.963205%2C48.040168&z=17" target="_blank" rel="noopener">Яндекс.Карты →</a></div>
+      </div>
+      <div class="mapbox"><iframe src="https://yandex.ru/map-widget/v1/?oid=21951038536&ll=37.963205%2C48.040168&z=17" allowfullscreen loading="lazy" title="Кафе Градус на Яндекс.Картах"></iframe></div>
+      <div class="mapfoot"><p>📍 Кафе «Градус» · Макеевка · маршрут построится в Яндекс.Картах</p><a class="btn sm" href="https://yandex.ru/maps/org/kafe_gradus/21951038536/?ll=37.963205%2C48.040168&z=17" target="_blank" rel="noopener">Построить маршрут</a></div>
+      <div class="faq" id="faq">
+        <div class="qa"><button>Как сделать заказ? <i>+</i></button><div class="ans"><p>Самый быстрый способ — позвонить управляющему по номеру +7 (949) 026-52-67. Можно написать в нашу группу ВКонтакте. А если хотите посчитать сумму заранее — отметьте блюда в меню кнопкой «В заказ», откройте «Оформить заказ» и продиктуйте список или отправьте его в ВК.</p></div></div>
+        <div class="qa"><button>Обязательно ли отмечать блюда в меню? <i>+</i></button><div class="ans"><p>Нет. Список в меню — просто удобный калькулятор. Можно сразу нажать «Оформить заказ», позвонить или описать заказ своими словами в текстовом поле — управляющий всё примет.</p></div></div>
+        <div class="qa"><button>Как выключить снег на сайте? <i>+</i></button><div class="ans"><p>Нажмите кнопку ❄️ в шапке сайта — снег остановится, иконка станет перечёркнутой. Повторное нажатие вернёт снег. Ваш выбор запоминается в браузере.</p></div></div>
+        <div class="qa"><button>Во сколько вы работаете? <i>+</i></button><div class="ans"><p>Ежедневно с 10:00 до 22:00, без выходных и перерывов.</p></div></div>
+        <div class="qa"><button>Можно ли забронировать столик? <i>+</i></button><div class="ans"><p>Да. Позвоните управляющему или напишите в нашу группу ВКонтакте, укажите дату, время и количество гостей — мы подтвердим бронь.</p></div></div>
+        <div class="qa"><button>Почему у бара несколько цен? <i>+</i></button><div class="ans"><p>Крепкий алкоголь подаётся порциями 50, 100 и 500 мл — цены указаны через дробь соответственно. В заказ добавляется минимальная порция 50 мл, остальное уточните у бармена.</p></div></div>
+        <div class="qa"><button>Что означает «день / вечер»? <i>+</i></button><div class="ans"><p>Это наш формат: днём — спокойная атмосфера, кофе и обеды; вечером — приглушённый свет, барная карта и музыка. Кнопка 🌙 в шапке переключает сайт между дневным и вечерним видом.</p></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="fin">
+    <div class="fb">
+      <div class="fl" id="footLogo"></div>
+      <div>
+        <div class="brand" onclick="go('home')" style="cursor:pointer"><span><b style="font-size:24px">ГРАДУС</b><i>Арзу food's ready</i></span></div>
+        <p>Кафе в Макеевке формата «день / вечер». Кухня, бар, кофе и десерты. Ежедневно с 10:00 до 22:00.</p>
+        <a class="vkrow" href="https://vk.ru/club226482177" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.8 17.2c-5.5 0-8.9-3.9-9-10.3h2.8c.1 4.7 2.2 6.7 3.8 7.1V6.9h2.7v4.1c1.6-.2 3.3-2 3.9-4.1h2.7c-.4 2.6-2.2 4.4-3.4 5.2 1.2.6 3.3 2.2 4.1 5.1h-3c-.6-2-2.2-3.5-4.3-3.7v3.7h-.3z"/></svg>
+          Мы ВКонтакте
+        </a>
+      </div>
+    </div>
+    <div class="fc"><h4>Разделы</h4><ul><li><a onclick="go('home')">Главная</a></li><li><a onclick="go('menu')">Меню</a></li><li><a onclick="go('order')">Оформить заказ</a></li><li><a onclick="go('contacts')">Контакты</a></li></ul></div>
+    <div class="fc"><h4>Связь</h4><ul><li><a href="tel:+79490265267">+7 (949) 026-52-67</a></li><li><a href="https://vk.ru/club226482177" target="_blank" rel="noopener">Группа ВКонтакте</a></li><li><a href="https://vk.me/club226482177" target="_blank" rel="noopener">Написать в группу</a></li><li><a href="https://yandex.ru/maps/org/kafe_gradus/21951038536/" target="_blank" rel="noopener">Яндекс.Карты</a></li><li>Ежедневно 10:00 – 22:00</li></ul></div>
+  </div>
+  <div class="fbot"><span>© 2026 Кафе «Градус». Арзу FOOD'S READY.</span><span>❄ Снег — кнопка в шапке · заказ по телефону или ВКонтакте</span></div>
+</footer>
+
+<div id="ov"></div>
+<aside id="drawer">
+  <div class="dt"><h3>🧾 Мой заказ</h3><button class="x" id="dX" aria-label="Закрыть">✕</button></div>
+  <div class="dl" id="dList"></div>
+  <div class="db">
+    <div class="tot"><span style="font-weight:700">Итого</span><b id="dSum">0 ₽</b></div>
+    <div class="hint">📞 Заказ по телефону или ВКонтакте. Отмечать блюда необязательно — можно просто позвонить.</div>
+    <textarea id="dNote" placeholder="Заметка: без сахара, со сметаной, к 15:00..."></textarea>
+    <button class="btn w" id="toOrder">Оформить заказ →</button>
+    <button class="clr" id="dClear">Очистить список</button>
+  </div>
+</aside>
+
+<div id="toast"></div>
+
+<script>
+/* ================= ЛОГОТИП ================= */
+function LOGO(u,ink){
+  const c=ink||'#1b1b1b', paper=ink?'none':'#f5f0e6';
+  return `<svg viewBox="0 0 240 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <g id="lf${u}" fill="${c}">
+      <ellipse cx="35" cy="88" rx="12" ry="4.8" transform="rotate(-44 35 88)"/>
+      <ellipse cx="29" cy="105" rx="12" ry="4.8" transform="rotate(-21 29 105)"/>
+      <ellipse cx="27" cy="122" rx="12" ry="4.8" transform="rotate(0 27 122)"/>
+      <ellipse cx="30" cy="139" rx="12" ry="4.8" transform="rotate(21 30 139)"/>
+      <ellipse cx="38" cy="154" rx="11" ry="4.5" transform="rotate(44 38 154)"/>
+    </g>
+    <path id="hat${u}" d="M120 34 C112 22 94 21 88 33 C74 30 64 41 68 54 C56 60 57 78 70 83 L70 86 L120 86 Z"/>
+  </defs>
+  <circle cx="120" cy="116" r="100" fill="${paper}" stroke="${c}" stroke-width="7"/>
+  <circle cx="120" cy="116" r="91" fill="none" stroke="${c}" stroke-width="2.4"/>
+  <use href="#lf${u}"/><use href="#lf${u}" transform="translate(240,0) scale(-1,1)"/>
+  <g fill="${paper}" stroke="${c}" stroke-width="6" stroke-linejoin="round">
+    <use href="#hat${u}"/><use href="#hat${u}" transform="translate(240,0) scale(-1,1)"/>
+    <path d="M70 86 H170 V108 A5 5 0 0 1 165 113 H75 A5 5 0 0 1 70 108 Z"/>
+  </g>
+  <path d="M78 99 H162" stroke="${c}" stroke-width="3" stroke-linecap="round"/>
+  <g stroke="${c}" stroke-width="2.4" stroke-linecap="round"><path d="M96 89 V96"/><path d="M120 88 V96"/><path d="M144 89 V96"/></g>
+  <g fill="${c}">
+    <ellipse cx="92" cy="140" rx="12.5" ry="17.5"/><rect x="88.4" y="155" width="7.2" height="44" rx="3.6"/>
+    <rect x="110.5" y="122" width="5.4" height="23" rx="2.7"/><rect x="118.3" y="119" width="5.4" height="26" rx="2.7"/><rect x="126.1" y="122" width="5.4" height="23" rx="2.7"/>
+    <path d="M110.5 141 H131.5 V147 A10.5 10.5 0 0 1 110.5 147 Z"/><rect x="117.4" y="152" width="7.2" height="47" rx="3.6"/>
+    <path d="M152 120 C163 126 165 143 160 154 L152 158 Z"/><rect x="148.4" y="153" width="7.2" height="46" rx="3.6"/>
+  </g>
+  <text x="120" y="256" text-anchor="middle" font-family="Nunito,'Russo One',Arial,sans-serif" font-size="43" font-weight="900" fill="${c}">Градус</text>
+  <text x="120" y="278" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.1" fill="${c}">АРЗУ FOOD'S READY</text></svg>`;
+}
+document.getElementById('iLogo').innerHTML=LOGO('a');
+document.getElementById('heroLogo').innerHTML=LOGO('b','#f7efe0');
+document.getElementById('corner').innerHTML=LOGO('c');
+document.getElementById('navLogo').innerHTML=LOGO('d');
+document.getElementById('footLogo').innerHTML=LOGO('e');
+
+/* ================= ФОТО ================= */
+const PX=id=>'https://images.pexels.com/photos/'+id+'/pexels-photo-'+id+'.jpeg?auto=compress&cs=tinysrgb&w=640&h=430&fit=crop';
+const US=id=>'https://images.unsplash.com/'+id+'?auto=format&fit=crop&w=640&h=430&q=72';
+const R={
+ salad:[PX(1640777),US('photo-1512621776951-a57141f2eefd')],
+ caesar:[PX(1213710),US('photo-1550304943-4f24f54ddde9')],
+ greek:[PX(1211887),US('photo-1540420773420-3366772f4999')],
+ soup:[PX(539451),US('photo-1547592166-23acbe3a624b')],
+ mushroom:[PX(1703272),US('photo-1547592180-85f173990554')],
+ pasta:[PX(1279330),US('photo-1612874742237-9828671438a4')],
+ steak:[PX(675951),US('photo-1600891964092-4316c288032e')],
+ chicken:[PX(361184),US('photo-1598103442097-8b74394b95c6')],
+ fish:[PX(262959),US('photo-1519708227418-c8fd9a32b7a2')],
+ burger:[PX(1639557),US('photo-1568901346375-23c9450c58cd')],
+ burger2:[PX(1633578),US('photo-1553979459-d2229ba7433b')],
+ burgerC:[PX(1639562),US('photo-1606755962773-d324e0a13086')],
+ hotdog:[PX(4518643),US('photo-1612392062122-8d88b0a7c5c5')],
+ fries:[PX(1583884),US('photo-1573080496219-bb080dd4f877')],
+ wings:[PX(2338407),US('photo-1527477396000-e27163b481c2')],
+ nuggets:[PX(60616),US('photo-1562967916-eb82221dfb44')],
+ sticks:[PX(4109111),US('photo-1531749668029-2db88e4276c7')],
+ shrimp:[PX(3763847),US('photo-1565680018434-b513d5e5fd47')],
+ fruit:[PX(1132047),US('photo-1610832958506-aa56368176cf')],
+ meatPlate:[PX(1927383),US('photo-1529692236671-f1f6cf9683ba')],
+ pickles:[PX(1098599),US('photo-1604976731038-c1b0e5c6c1c1')],
+ lemon:[PX(1414130),US('photo-1590502593747-42a996133562')],
+ dumpling:[PX(5409017),US('photo-1626804475297-41608ea09aeb')],
+ bread:[PX(1775043),US('photo-1509440159596-0249088772ff')],
+ sauce:[US('photo-1472476443507-c7a5948772fc'),PX(1414130)],
+ vodka:[PX(1283219),US('photo-1569529465841-dfecdab7503b')],
+ cognac:[PX(602750),US('photo-1527281400683-1aae777175f8')],
+ whiskey:[PX(602750),US('photo-1527281400683-1aae777175f8')],
+ gin:[PX(1283219),US('photo-1514362545857-3bc16c4c7d1b')],
+ liqueur:[PX(338713),US('photo-1514362545857-3bc16c4c7d1b')],
+ wine:[PX(1407857),US('photo-1510812431401-41d2bd2722f3')],
+ sparkling:[PX(1407857),US('photo-1547595628-c61a29f496f8')],
+ beer:[PX(1552630),US('photo-1535958636474-b021ee887b13')],
+ beerDark:[PX(1269025),US('photo-1608270586620-248524c67de9')],
+ long:[PX(338713),US('photo-1514362545857-3bc16c4c7d1b')],
+ mojito:[PX(2109105),US('photo-1551024709-8f23befc6f87')],
+ cola:[PX(50593),US('photo-1554866585-cd94860890b7')],
+ shots:[PX(1283219),US('photo-1514362545857-3bc16c4c7d1b')],
+ espresso:[PX(302899),US('photo-1510591509098-f4fdc6d0ff04')],
+ americano:[PX(312418),US('photo-1497935586351-b67a49e012bf')],
+ latte:[PX(312418),US('photo-1461023058943-07fcbe16d735')],
+ capp:[PX(302899),US('photo-1572442388796-11668a67e53d')],
+ tea:[PX(1417945),US('photo-1571934831395-4529b2a7e0eb')],
+ teaBerry:[PX(1493080),US('photo-1597481499750-3e6b22637e12')],
+ juice:[PX(158053),US('photo-1600271886742-f049cd451bba')],
+ juiceBerry:[PX(96974),US('photo-1553530666-ba11a7da3888')],
+ soda:[PX(2983100),US('photo-1624517452488-04869289c4ca')],
+ water:[PX(327090),US('photo-1548839140-29a749e1cf4d')],
+ cheesecake:[US('photo-1533134242443-d4fd215305ad'),PX(1126359)],
+ icecream:[PX(1362534),US('photo-1563805042-7684c019e1cb')],
+ syrniki:[PX(1126359),US('photo-1528207776546-365bb710ee93')]
+};
+const HERO=[US('photo-1554118811-1e0d58224f24'),PX(1307698),US('photo-1517248135467-4c7edcad34c4'),PX(260922)];
+const PHOTOS=window.GRADUS_PHOTOS||{};
+function chain(it){const own=PHOTOS[it.key];return own?[own,...it.r]:it.r.slice()}
+function NEXTIMG(el){
+  const list=(el.dataset.srcs||'').split('|').filter(Boolean);
+  let i=parseInt(el.dataset.i||'1',10);
+  if(i<list.length){el.dataset.i=String(i+1);el.src=list[i];return}
+  el.remove();const p=el.closest('.pic');if(p)p.classList.add('done');
+}
+function OKIMG(el){el.classList.add('ok');const p=el.closest('.pic');if(p)p.classList.add('done')}
+
+/* ================= МЕНЮ (без глинтвейна) ================= */
+const MENU={
+ kitchen:{label:'🍽 Кухня',subs:[
+  {id:'salads',label:'Салаты',title:'🥗 Салаты',items:[
+   {n:'Влюблённость',p:550,w:'250 г',d:'Куриное филе, сыр, шампиньоны, огурец, кунжут',r:R.salad,e:'🥗'},
+   {n:'Мясной с овощами',p:600,w:'250 г',d:'Яблоко, язык, свинина, помидор, огурец, майонез',r:R.salad,e:'🥗'},
+   {n:'Красное море',p:500,w:'250 г',d:'Крабовые палочки, помидор, перец, сыр, чеснок, майонез',r:R.salad,e:'🦀'},
+   {n:'Греческий',p:550,w:'250 г',d:'Помидор, огурец, перец, сыр Фета, оливковое масло, кориандр',r:R.greek,e:'🥗'},
+   {n:'Цезарь',p:600,w:'250 г',d:'Куриное филе, Айсберг, Пармезан, яйцо, сухари, соус Цезарь',r:R.caesar,e:'🥗'},
+   {n:'Цезарь с креветкой',p:750,w:'250 г',d:'Креветки, Айсберг, Пармезан, яйцо, черри, сухари, соус',r:R.caesar,e:'🍤'},
+   {n:'Тёплый с баклажанами',p:800,w:'250 г',d:'Баклажаны, помидор, микс салатов, кедровый орех, сливочный сыр, чили, кинза',r:R.salad,e:'🍆',hit:'Хит'},
+   {n:'Тёплый с курицей',p:750,w:'300 г',d:'Салат, перец, помидор, жареный лук, куриное филе, кунжут',r:R.salad,e:'🥗'}]},
+  {id:'soups',label:'Супы',title:'🍲 Супы',items:[
+   {n:'Лапша куриная',p:400,w:'350 мл',d:'Домашняя куриная лапша с зеленью',r:R.soup,e:'🍜'},
+   {n:'Суп грибной, сухарики',p:350,w:'350 мл',d:'Крем-суп из шампиньонов с сухариками',r:R.mushroom,e:'🍄'},
+   {n:'Окрошка',p:400,w:'350 мл',d:'Классическая окрошка на квасе',r:R.soup,e:'🥣'},
+   {n:'Солянка мясная',p:470,w:'350 мл',d:'Наваристая солянка с мясным ассорти',r:R.soup,e:'🍲'},
+   {n:'Борщ, сало, пампушка',p:360,w:'350 мл',d:'Домашний борщ с салом и пампушкой',r:R.soup,e:'🍲'}]},
+  {id:'pasta',label:'Паста',title:'🍝 Паста',items:[
+   {n:'Паста Карбонара',p:550,w:'300 г',d:'Паста, бекон в сливочно-чесночном соусе, Пармезан',r:R.pasta,e:'🍝'},
+   {n:'Паста Фетучини',p:600,w:'300 г',d:'Паста, курица, грибы в сливочно-чесночном соусе',r:R.pasta,e:'🍝'},
+   {n:'Паста с креветками',p:720,w:'300 г',d:'Паста, креветки в сливочно-чесночном соусе, Пармезан',r:R.pasta,e:'🍤'}]},
+  {id:'hotpot',label:'Жаркое',title:'🍛 Жаркое в горшочке',items:[
+   {n:'Жаркое из свинины',p:500,w:'500 г',d:'Картофель, свинина, лук, перец болгарский',r:R.soup,e:'🍲'},
+   {n:'Жаркое из курицы',p:400,w:'500 г',d:'Картофель, курица, лук, перец болгарский',r:R.soup,e:'🍲'}]},
+  {id:'meat',label:'Мясные',title:'🥩 Мясные блюда',items:[
+   {n:'Отбивная свиная',p:550,w:'300 г',d:'Сочная свиная отбивная на гриле',r:R.steak,e:'🥩'},
+   {n:'Отбивная куриная',p:500,w:'300 г',d:'Нежная куриная отбивная в панировке',r:R.chicken,e:'🍗'},
+   {n:'Мясо по-монастырски',p:850,w:'300 г',d:'Свинина, запечённая с сыром и овощами',r:R.steak,e:'🥩'},
+   {n:'Курица с ананасом',p:550,w:'300 г',d:'Куриное филе с ананасом и сыром',r:R.chicken,e:'🍍',hit:'Хит'},
+   {n:'Жульен',p:350,w:'150 г',d:'Классический жульен с грибами и сыром',r:R.mushroom,e:'🍄'}]},
+  {id:'fish',label:'Рыбные',title:'🐟 Рыбные блюда',items:[
+   {n:'Стейк масляной рыбы',p:1250,w:'500 г',d:'Подаётся с рисом и фирменным соусом',r:R.fish,e:'🐟'},
+   {n:'Морской окунь',p:1100,w:'500 г',d:'С картофелем по-деревенски и фирменным соусом',r:R.fish,e:'🐟'}]},
+  {id:'burgers',label:'Бургеры',title:'🍔 Бургеры',items:[
+   {n:'Блэк Черри',p:610,w:'',d:'Говяжья котлета, чеддер, моцарелла, бекон, вишнёвый конфитюр',r:R.burger,e:'🍔',hit:'Хит'},
+   {n:'Гранд',p:610,w:'',d:'Говяжья котлета, чеддер, яйцо, бекон, огурец, лук',r:R.burger2,e:'🍔'},
+   {n:'Олд Скул',p:450,w:'',d:'Говяжья котлета, чеддер, салат, лук, помидор, огурец',r:R.burger,e:'🍔'},
+   {n:'Релиш',p:610,w:'',d:'Говяжья котлета, чеддер, помидор, яйцо, бекон, соус релиш',r:R.burger2,e:'🍔'},
+   {n:'Чикен',p:400,w:'',d:'Куриная котлета, салат, чеддер, помидор, огурец',r:R.burgerC,e:'🍔'},
+   {n:'Кинг',p:450,w:'',d:'Говяжья котлета, чеддер, бекон, помидор, огурец',r:R.burger,e:'🍔'},
+   {n:'Хот Чили',p:450,w:'',d:'Говяжья котлета, чеддер, халапеньо, лук, острый соус',r:R.burger2,e:'🌶',hit:'Остро'},
+   {n:'Фитнес Цезарь',p:500,w:'',d:'Куриная котлета, чеддер, Пармезан, яйцо, соус Цезарь',r:R.burgerC,e:'🍔'},
+   {n:'Премиум сыр',p:500,w:'',d:'Говяжья котлета, три сыра, картофель, соус дор блю',r:R.burger2,e:'🧀'},
+   {n:'По-деревенски',p:450,w:'',d:'Говяжья котлета, чеддер, картофель, грибы, фирменный соус',r:R.burger,e:'🍔'}]},
+  {id:'hotdogs',label:'Хот-доги',title:'🌭 Хот-доги',items:[
+   {n:'Французский хот-дог',p:270,w:'',d:'Булочка, молочная сосиска, кетчуп, майонез, горчица',r:R.hotdog,e:'🌭'},
+   {n:'Датский хот-дог',p:275,w:'',d:'Булочка, баварская сосиска, жареный лук, огурец',r:R.hotdog,e:'🌭'}]},
+  {id:'fry',label:'Фритюр',title:'🍟 Фритюр',items:[
+   {n:'Картофель фри',p:250,w:'150 г',d:'Хрустящий картофель фри',r:R.fries,e:'🍟'},
+   {n:'Картофель по-деревенски',p:250,w:'150 г',d:'Ароматный картофель со специями',r:R.fries,e:'🥔'},
+   {n:'Куриные крылья',p:500,w:'250 г',d:'Хрустящие крылышки в специях',r:R.wings,e:'🍗'},
+   {n:'Наггетсы куриные',p:300,w:'150 г',d:'Сочные куриные наггетсы с соусом',r:R.nuggets,e:'🍗'},
+   {n:'Сырные палочки',p:550,w:'150 г',d:'Хрустящие сырные палочки',r:R.sticks,e:'🧀'},
+   {n:'Луковые кольца',p:300,w:'100 г',d:'Хрустящие кольца лука в кляре',r:R.fries,e:'🧅'},
+   {n:'Кольца кальмаров',p:550,w:'150 г',d:'Нежные кольца кальмара в кляре',r:R.shrimp,e:'🦑'},
+   {n:'Креветка темпура',p:650,w:'100 г',d:'Креветки в лёгком кляре темпура',r:R.shrimp,e:'🍤'}]},
+  {id:'snacks',label:'Закуски',title:'🥒 Закуски',items:[
+   {n:'Фруктовая тарелка',p:500,w:'500 г',d:'Киви, апельсин, яблоко',r:R.fruit,e:'🍎'},
+   {n:'Овощная тарелка',p:500,w:'200 г',d:'Огурец, помидор, перец, лист салата',r:R.greek,e:'🥒'},
+   {n:'Мясная тарелка',p:950,w:'200 г',d:'Два вида сырокопчёных колбас / бекон',r:R.meatPlate,e:'🥓'},
+   {n:'Селёдка',p:400,w:'150 г',d:'Сельдь, маринованный лук',r:R.fish,e:'🐟'},
+   {n:'Грибочки',p:400,w:'150 г',d:'Ассорти маринованных грибов',r:R.mushroom,e:'🍄'},
+   {n:'Соленья',p:460,w:'300 г',d:'Огурец, помидор, квашеная капуста',r:R.pickles,e:'🥒'},
+   {n:'Маслины',p:350,w:'100 г',d:'Отборные маслины',r:R.pickles,e:'🫒'},
+   {n:'Лимон',p:300,w:'1 шт',d:'Свежий лимон',r:R.lemon,e:'🍋'}]},
+  {id:'dumplings',label:'Пельмени',title:'🥟 Пельмени и вареники',items:[
+   {n:'Пельмени с курицей',p:350,w:'250/50 г',d:'Собственное производство, со сметаной',r:R.dumpling,e:'🥟',hit:'Своё'},
+   {n:'Пельмени с уткой',p:400,w:'250/50 г',d:'Собственное производство, со сметаной',r:R.dumpling,e:'🥟',hit:'Своё'},
+   {n:'Пельмени с индейкой',p:400,w:'250/50 г',d:'Собственное производство, со сметаной',r:R.dumpling,e:'🥟'},
+   {n:'Пельмени со свининой',p:360,w:'250/50 г',d:'Собственное производство, со сметаной',r:R.dumpling,e:'🥟'},
+   {n:'Пельмени с говядиной',p:400,w:'250/50 г',d:'Собственное производство, со сметаной',r:R.dumpling,e:'🥟'},
+   {n:'Вареники с картофелем',p:250,w:'250/50 г',d:'Подаются со сметаной',r:R.dumpling,e:'🥟'},
+   {n:'Вареники с капустой',p:250,w:'250/50 г',d:'Подаются со сметаной',r:R.dumpling,e:'🥟'},
+   {n:'Вареники с творогом',p:250,w:'250/50 г',d:'Подаются со сметаной',r:R.dumpling,e:'🥟'}]},
+  {id:'bread',label:'Хлеб',title:'🍞 Хлеб',items:[
+   {n:'Хлеб белый',p:15,w:'1 шт',d:'Свежий белый хлеб',r:R.bread,e:'🍞'},
+   {n:'Хлеб чёрный',p:15,w:'1 шт',d:'Ароматный чёрный хлеб',r:R.bread,e:'🍞'}]},
+  {id:'sauces',label:'Соусы',title:'🥫 Соусы',items:[
+   {n:'Горчица',p:40,w:'70 г',d:'Острая столовая горчица',r:R.sauce,e:'🥫'},
+   {n:'Чесночный',p:100,w:'70 г',d:'Сливочный соус с чесноком',r:R.sauce,e:'🥫'},
+   {n:'Сырный',p:100,w:'70 г',d:'Густой сырный соус',r:R.sauce,e:'🥫'},
+   {n:'Грибной',p:100,w:'70 г',d:'Соус с шампиньонами',r:R.sauce,e:'🥫'},
+   {n:'Кетчуп',p:100,w:'70 г',d:'Томатный кетчуп',r:R.sauce,e:'🥫'},
+   {n:'Кисло-сладкий',p:100,w:'70 г',d:'Азиатский кисло-сладкий соус',r:R.sauce,e:'🥫'},
+   {n:'Барбекю',p:100,w:'70 г',d:'Дымный соус барбекю',r:R.sauce,e:'🥫'},
+   {n:'Брусничный',p:100,w:'70 г',d:'Ягодный соус из брусники',r:R.sauce,e:'🥫'}]}
+ ]},
+ bar:{label:'🍸 Бар',subs:[
+  {id:'vodka',label:'Водка',title:'🍶 Водка',items:[
+   {n:'Царская оригинальная',p:135,pt:'135 / 270 / 1350 ₽',w:'50 / 100 / 500 мл',d:'Цена за 50 мл',r:R.vodka,e:'🍶'},
+   {n:'Царская фруктовая',p:1100,pt:'1100 / 1550 ₽',w:'500 / 700 мл',d:'Фруктовая водка',r:R.vodka,e:'🍶'},
+   {n:'Царская Золотая',p:150,pt:'150 / 300 / 1500 ₽',w:'50 / 100 / 500 мл',d:'Цена за 50 мл',r:R.vodka,e:'🍶'},
+   {n:'Коноплянка',p:110,pt:'110 / 220 / 1100 ₽',w:'50 / 100 / 500 мл',d:'Цена за 50 мл',r:R.vodka,e:'🍶'},
+   {n:'Перцовая',p:110,pt:'110 / 220 / 1100 ₽',w:'50 / 100 / 500 мл',d:'С перцем и мёдом',r:R.vodka,e:'🌶'},
+   {n:'Хлебная',p:90,pt:'90 / 180 / 900 ₽',w:'50 / 100 / 500 мл',d:'Мягкий хлебный вкус',r:R.vodka,e:'🍶'}]},
+  {id:'cognac',label:'Коньяк',title:'🥃 Коньяк',items:[
+   {n:'Коньяк грузинский 3-х летний',p:220,pt:'220 / 440 / 2200 ₽',w:'50 / 100 / 500 мл',d:'Выдержка 3 года',r:R.cognac,e:'🥃'},
+   {n:'Коньяк грузинский 5-ти летний',p:240,pt:'240 / 480 / 2400 ₽',w:'50 / 100 / 500 мл',d:'Выдержка 5 лет',r:R.cognac,e:'🥃'},
+   {n:'Коньяк армянский 3-х летний',p:145,pt:'145 / 290 / 1450 ₽',w:'50 / 100 / 500 мл',d:'Выдержка 3 года',r:R.cognac,e:'🥃'}]},
+  {id:'strong',label:'Крепкий',title:'🥃 Крепкий алкоголь',items:[
+   {n:'Джин',p:110,pt:'110 / 220 / 1540 ₽',w:'50 / 100 / 500 мл',d:'Цена за 50 мл',r:R.gin,e:'🍸'},
+   {n:'Мартини',p:105,pt:'105 / 210 / 2100 ₽',w:'50 / 100 / 500 мл',d:'Вермут',r:R.wine,e:'🍸'},
+   {n:'Виски',p:160,pt:'160 / 320 / 3200 ₽',w:'50 / 100 / 500 мл',d:'Цена за 50 мл',r:R.whiskey,e:'🥃'},
+   {n:'Виски премиум',p:275,pt:'275 / 550 / 5500 ₽',w:'50 / 100 / 500 мл',d:'Цена за 50 мл',r:R.whiskey,e:'🥃'},
+   {n:'Виски ультра премиум',p:330,pt:'330 / 660 / 6600 ₽',w:'50 / 100 / 500 мл',d:'Цена за 50 мл',r:R.whiskey,e:'🥃'},
+   {n:'Ликёр',p:110,pt:'110 / 220 / 1100 ₽',w:'50 / 100 / 500 мл',d:'Цена за 50 мл',r:R.liqueur,e:'🍸'},
+   {n:'Самбука',p:345,pt:'345 / 690 / 3450 ₽',w:'50 / 100 / 500 мл',d:'Анисовый ликёр',r:R.vodka,e:'🍸'},
+   {n:'Текила',p:275,pt:'275 / 550 / 2750 ₽',w:'50 / 100 / 500 мл',d:'Цена за 50 мл',r:R.gin,e:'🍸'},
+   {n:'Абсент',p:135,pt:'135 / 270 / 1350 ₽',w:'50 / 100 / 500 мл',d:'Цена за 50 мл',r:R.liqueur,e:'🍸'}]},
+  {id:'wine',label:'Вино',title:'🍷 Вино и игристые',items:[
+   {n:'Абрау-Дюрсо Розовое П/С',p:1100,w:'750 мл',d:'Игристое розовое полусладкое',r:R.sparkling,e:'🍾'},
+   {n:'Абрау-Дюрсо Красное П/С',p:1100,w:'750 мл',d:'Игристое красное полусладкое',r:R.wine,e:'🍷'},
+   {n:'Абрау-Дюрсо Белое П/С',p:1100,w:'750 мл',d:'Игристое белое полусладкое',r:R.sparkling,e:'🥂'},
+   {n:'Абрау-Дюрсо Брют',p:1100,w:'750 мл',d:'Игристое брют',r:R.sparkling,e:'🍾'},
+   {n:'Левъ Голицын Брют',p:1400,w:'750 мл',d:'Игристое брют',r:R.sparkling,e:'🍾'},
+   {n:'Левъ Голицын П/С',p:1400,w:'750 мл',d:'Игристое полусладкое',r:R.sparkling,e:'🍾'},
+   {n:'Шато Тамань П/С',p:1350,w:'750 мл',d:'Игристое полусладкое',r:R.sparkling,e:'🍾'},
+   {n:'Шато Тамань Брют',p:1350,w:'750 мл',d:'Игристое брют',r:R.sparkling,e:'🍾'},
+   {n:'Martini Asti Spumante',p:3600,w:'750 мл',d:'Итальянское игристое, 7,5%',r:R.sparkling,e:'🍾'},
+   {n:'Грузинское красное 0,7',p:250,pt:'250 / 500 / 1500 ₽',w:'250 / 500 / 750 мл',d:'Сухое / полусухое / полусладкое',r:R.wine,e:'🍷'},
+   {n:'Грузинское белое 0,7',p:250,pt:'250 / 500 / 1500 ₽',w:'250 / 500 / 750 мл',d:'Сухое / полусладкое',r:R.wine,e:'🥂'}]},
+  {id:'beer',label:'Пиво',title:'🍺 Пиво',items:[
+   {n:'Балтика № 0',p:190,w:'450 мл',d:'Безалкогольное',r:R.beer,e:'🍺'},
+   {n:'Варница Светлое',p:220,w:'500 мл',d:'Классическое светлое',r:R.beer,e:'🍺'},
+   {n:'Варница Бархатное',p:220,w:'500 мл',d:'Тёмное бархатное',r:R.beerDark,e:'🍺'},
+   {n:'Чешское для баров',p:190,w:'450 мл',d:'Чешский лагер',r:R.beer,e:'🍺'},
+   {n:'Jezek',p:190,w:'450 мл',d:'Чешское светлое',r:R.beer,e:'🍺'},
+   {n:'Krusovice Светлое',p:190,w:'450 мл',d:'Чешское светлое',r:R.beer,e:'🍺'},
+   {n:'Хадыженское разливное',p:190,w:'500 мл',d:'Свежее разливное',r:R.beer,e:'🍺'}]},
+  {id:'longs',label:'Лонги',title:'🍹 Лонги',items:[
+   {n:'Текила Санрайз',p:550,w:'220 мл',d:'Текила, апельсин, гренадин',r:R.long,e:'🍹'},
+   {n:'Зелёная любовь',p:520,w:'250 мл',d:'',r:R.mojito,e:'🍹'},
+   {n:'Хладбище разума',p:680,w:'250 мл',d:'',r:R.long,e:'🍹'},
+   {n:'Гарибальди',p:530,w:'200 мл',d:'Кампари, апельсин',r:R.long,e:'🍹'},
+   {n:'Душа Бармена',p:650,w:'250 мл',d:'',r:R.long,e:'🍹'},
+   {n:'Радуга',p:670,w:'250 мл',d:'',r:R.long,e:'🍹'},
+   {n:'Майтай',p:480,w:'200 мл',d:'Ром, миндаль, лайм',r:R.long,e:'🍹'},
+   {n:'Виски-кола',p:480,w:'200 мл',d:'',r:R.cola,e:'🥃'},
+   {n:'Ром-кола',p:480,w:'200 мл',d:'',r:R.cola,e:'🥃'},
+   {n:'Отвертка',p:420,w:'250 мл',d:'Водка, апельсиновый сок',r:R.long,e:'🍹'},
+   {n:'Мартини',p:540,w:'250 мл',d:'',r:R.wine,e:'🍸'},
+   {n:'Ультрафиолет',p:560,w:'250 мл',d:'',r:R.long,e:'🍹'},
+   {n:'Сочный гранат',p:520,w:'250 мл',d:'',r:R.long,e:'🍹'},
+   {n:'Джин-тоник',p:510,w:'200 мл',d:'',r:R.gin,e:'🍸'},
+   {n:'Секс на пляже',p:510,w:'250 мл',d:'',r:R.long,e:'🍹'},
+   {n:'Ябинка Санрайз',p:580,w:'250 мл',d:'',r:R.long,e:'🍹'},
+   {n:'Ламбада',p:620,w:'250 мл',d:'',r:R.long,e:'🍹'},
+   {n:'Гавайи',p:630,w:'250 мл',d:'',r:R.long,e:'🍹'},
+   {n:'Напиток Дж. Джонстейн',p:550,w:'250 мл',d:'',r:R.cola,e:'🥃'},
+   {n:'Голубая Лагуна',p:550,w:'250 мл',d:'',r:R.long,e:'🍹'},
+   {n:'Дон Айленд Айсти',p:750,w:'300 мл',d:'',r:R.long,e:'🍹'},
+   {n:'Конани',p:550,w:'50 мл',d:'',r:R.long,e:'🍹'}]},
+  {id:'shots',label:'Шоты',title:'🥃 Шоты',items:[
+   {n:'Б-52',p:410,w:'60 мл',d:'Кофейный ликёр, сливки, апельсиновый ликёр',r:R.shots,e:'🥃',hit:'С огнём'},
+   {n:'Б-53',p:420,w:'60 мл',d:'Кофейный ликёр, сливки, абсент',r:R.shots,e:'🥃',hit:'С огнём'},
+   {n:'Хиросима',p:420,w:'60 мл',d:'Самбука, сливки, абсент, гренадин',r:R.shots,e:'🥃'},
+   {n:'Медуза',p:410,w:'60 мл',d:'Ром, сливки, голубой ликёр',r:R.shots,e:'🥃'},
+   {n:'БМВ',p:450,w:'60 мл',d:'Сливочный ликёр, мятный ликёр, виски',r:R.shots,e:'🥃'},
+   {n:'Зелёный мексиканец',p:410,w:'60 мл',d:'Текила, дынный ликёр, лайм',r:R.shots,e:'🥃'},
+   {n:'Голубые облака',p:450,w:'60 мл',d:'Водка, голубой ликёр, сливки',r:R.shots,e:'🥃'}]}
+ ]},
+ drinks:{label:'☕ Напитки',subs:[
+  {id:'coffee',label:'Кофе',title:'☕ Кофе',items:[
+   {n:'Эспрессо',p:130,w:'80 мл',d:'Плотный, с карамельной сладостью',r:R.espresso,e:'☕'},
+   {n:'Эспрессо двойной',p:150,w:'100 мл',d:'Двойная порция',r:R.espresso,e:'☕'},
+   {n:'Американо',p:130,w:'150 мл',d:'Эспрессо с горячей водой',r:R.americano,e:'☕'},
+   {n:'Американо двойной',p:180,w:'250 мл',d:'Двойная порция',r:R.americano,e:'☕'},
+   {n:'Латте',p:170,w:'250 мл',d:'Мягкий молочный кофе',r:R.latte,e:'☕',hit:'Хит'},
+   {n:'Латте двойной',p:250,w:'250 мл',d:'Двойная порция',r:R.latte,e:'☕'},
+   {n:'Капучино',p:150,w:'100 мл',d:'Бархатная молочная пенка',r:R.capp,e:'☕',hit:'Хит'},
+   {n:'Капучино двойной',p:230,w:'150 мл',d:'Двойная порция',r:R.capp,e:'☕'}]},
+  {id:'tea',label:'Чай',title:'🍵 Чай',items:[
+   {n:'Весёлый фрукт',p:150,w:'500 мл',d:'Каркаде, яблоко, ананас, шиповник, изюм',r:R.teaBerry,e:'🍵'},
+   {n:'Молочный улун',p:200,w:'500 мл',d:'Зелёный чай с молочным вкусом',r:R.tea,e:'🍵'},
+   {n:'Чай с облепихой',p:200,w:'500 мл',d:'Чёрный чай, облепиха, лимон',r:R.teaBerry,e:'🍊'},
+   {n:'Чёрный классический',p:150,w:'500 мл',d:'Классический чёрный чай',r:R.tea,e:'🍵'}]},
+  {id:'authortea',label:'Авторский чай',title:'🌿 Авторский чай · 350 мл',items:[
+   {n:'Брусника-каркаде',p:200,w:'350 мл',d:'Брусника и каркаде',r:R.teaBerry,e:'🫐'},
+   {n:'Имбирь-лимон',p:200,w:'350 мл',d:'Имбирь, лимон, мёд',r:R.tea,e:'🍋',hit:'Зима'},
+   {n:'Клюква-апельсин',p:200,w:'350 мл',d:'Клюква и апельсин',r:R.teaBerry,e:'🍊'},
+   {n:'Смородина-малина-мята',p:200,w:'350 мл',d:'Ягоды и мята',r:R.teaBerry,e:'🫐'},
+   {n:'Облепиха-апельсин',p:200,w:'350 мл',d:'Облепиха и апельсин',r:R.teaBerry,e:'🍊'},
+   {n:'Смородина-чабрец',p:200,w:'350 мл',d:'Смородина и чабрец',r:R.tea,e:'🌿'},
+   {n:'Рябиновый',p:200,w:'350 мл',d:'Рябина и травы',r:R.teaBerry,e:'🫐'}]},
+  {id:'juices',label:'Соки',title:'🧃 Соки',items:[
+   {n:'Яблоко',p:100,pt:'100 / 400 ₽',w:'250 / 1000 мл',d:'Яблочный сок',r:R.juice,e:'🍎'},
+   {n:'Клубника',p:100,pt:'100 / 400 ₽',w:'250 / 1000 мл',d:'Клубничный сок',r:R.juiceBerry,e:'🍓'},
+   {n:'Вишня',p:100,pt:'100 / 400 ₽',w:'250 / 1000 мл',d:'Вишнёвый сок',r:R.juiceBerry,e:'🍒'},
+   {n:'Апельсин',p:100,pt:'100 / 400 ₽',w:'250 / 1000 мл',d:'Апельсиновый сок',r:R.juice,e:'🍊'},
+   {n:'Томатный',p:100,pt:'100 / 400 ₽',w:'250 / 1000 мл',d:'Томатный сок',r:R.juiceBerry,e:'🍅'}]},
+  {id:'soda',label:'Газировка',title:'🥤 Газированные напитки',items:[
+   {n:'Пепси',p:200,w:'300 мл',d:'Pepsi',r:R.cola,e:'🥤'},
+   {n:'Кола',p:200,w:'300 мл',d:'Coca-Cola',r:R.cola,e:'🥤'},
+   {n:'Фанта',p:200,w:'300 мл',d:'Fanta — апельсин',r:R.soda,e:'🥤'},
+   {n:'Спрайт',p:200,w:'300 мл',d:'Sprite — лимон-лайм',r:R.soda,e:'🥤'},
+   {n:'Вода газированная',p:60,w:'500 мл',d:'Питьевая газированная вода',r:R.water,e:'💧'},
+   {n:'Вода негазированная',p:60,w:'500 мл',d:'Питьевая негазированная вода',r:R.water,e:'💧'}]}
+ ]},
+ desserts:{label:'🍰 Десерты',subs:[
+  {id:'desserts',label:'Десерты',title:'🍰 Десерты',items:[
+   {n:'Чизкейк Нью-Йорк',p:390,w:'150 г',d:'Классический чизкейк на песочной основе с ягодным соусом',r:R.cheesecake,e:'🍰',hit:'Хит'},
+   {n:'Мороженое с фруктами',p:400,w:'250 г',d:'Пломбир, апельсин, киви, клубничный сироп',r:R.icecream,e:'🍨'},
+   {n:'Мороженое Сникерс',p:450,w:'250 г',d:'Пломбир, арахис, шоколад, карамель, трубочка',r:R.icecream,e:'🍨'},
+   {n:'Мороженое Баунти',p:450,w:'250 г',d:'Пломбир, кокосовая стружка, шоколад, трубочка',r:R.icecream,e:'🍨'},
+   {n:'Белый пломбир',p:350,w:'250 г',d:'Классический белый пломбир',r:R.icecream,e:'🍦'},
+   {n:'Сырники',p:300,w:'3 шт',d:'Подаются со сметаной или сгущёнкой',r:R.syrniki,e:'🥞'}]}
+ ]}
+};
+const ALL={};
+Object.values(MENU).forEach(c=>c.subs.forEach(s=>s.items.forEach(i=>{i.key=s.id+'|'+i.n;i.subLabel=s.label;ALL[i.key]=i})));
+
+/* ================= РЕНДЕР МЕНЮ ================= */
+const money=n=>n.toLocaleString('ru-RU')+' ₽';
+function cardHTML(it,i){
+  const ch=chain(it);
+  return `<article class="card" style="animation-delay:${Math.min(i*.04,.5)}s">
+   <div class="pic">
+     ${it.hit?`<span class="bdg${it.hit==='Остро'||it.hit==='С огнём'?' hot':''}">${it.hit}</span>`:''}
+     <div class="fb"><span>${it.e}</span><small>${it.n}</small></div>
+     <div class="shim"></div>
+     <img class="ph" src="${ch[0]}" data-srcs="${ch.join('|')}" data-i="1" alt="${it.n}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onload="OKIMG(this)" onerror="NEXTIMG(this)">
+   </div>
+   <div class="body">
+     <div class="row"><h3 class="nm">${it.n}</h3><span class="pr">${it.pt||money(it.p)}</span></div>
+     ${it.d?`<p class="ds">${it.d}</p>`:''}
+     ${it.w?`<span class="mt">${it.w}</span>`:''}
+     <button class="add" data-k="${it.key}">В заказ +</button>
+   </div></article>`;
+}
+(function buildMenu(){
+  const tabs=document.getElementById('tabs'),cats=document.getElementById('cats');
+  Object.entries(MENU).forEach(([k,c],ci)=>{
+    const b=document.createElement('button');
+    b.className='tab'+(ci===0?' on':'');b.textContent=c.label;
+    b.onclick=()=>{tabs.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+      cats.querySelectorAll('.cat').forEach(x=>x.classList.remove('on'));document.getElementById('cat-'+k).classList.add('on')};
+    tabs.appendChild(b);
+    const box=document.createElement('div');box.className='cat'+(ci===0?' on':'');box.id='cat-'+k;
+    const st=document.createElement('div');st.className='stabs';box.appendChild(st);
+    c.subs.forEach((s,si)=>{
+      const sb=document.createElement('button');sb.className='stab'+(si===0?' on':'');sb.textContent=s.label;
+      sb.onclick=()=>{st.querySelectorAll('.stab').forEach(x=>x.classList.remove('on'));sb.classList.add('on');
+        box.querySelectorAll('.sc').forEach(x=>x.classList.remove('on'));box.querySelector('#sc-'+s.id).classList.add('on')};
+      st.appendChild(sb);
+      const sec=document.createElement('div');sec.className='sc'+(si===0?' on':'');sec.id='sc-'+s.id;
+      sec.innerHTML=`<h3 class="ch">${s.title}</h3><div class="grid">${s.items.map(cardHTML).join('')}</div>`;
+      box.appendChild(sec);
+    });
+    cats.appendChild(box);
+  });
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('.add');if(!b)return;
+    add(b.dataset.k);b.classList.add('in');b.textContent='Добавлено ✓';
+    setTimeout(()=>{b.classList.remove('in');b.textContent='В заказ +'},1200);
+  });
+})();
+
+/* ================= ХИТЫ И ЗИМНИЕ КАРТОЧКИ ================= */
+(function(){
+  const keys=['burgers|Блэк Черри','salads|Цезарь','desserts|Чизкейк Нью-Йорк','coffee|Капучино','meat|Курица с ананасом','dumplings|Пельмени с уткой'];
+  const box=document.getElementById('hits');
+  box.innerHTML=keys.map(k=>{
+    const it=ALL[k];if(!it)return'';
+    const ch=chain(it);
+    const desc=it.d?(it.d.length>44?it.d.slice(0,44)+'…':it.d):(it.w||it.subLabel||'');
+    return `<div class="hit" data-hit="${it.key}" role="button" tabindex="0" aria-label="Добавить ${it.n} в заказ">
+      <div class="em">${it.e}</div>
+      <img src="${ch[0]}" data-srcs="${ch.join('|')}" data-i="1" alt="${it.n}" loading="lazy" referrerpolicy="no-referrer" onerror="NEXTIMG(this)">
+      <div class="ov"></div><span class="fl">Хит</span>
+      <div class="tx"><b>${it.n}</b><span>${desc}</span><u>${money(it.p)}</u></div>
+    </div>`;
+  }).join('');
+  const fire=el=>{const h=el.closest('[data-hit]');if(h)add(h.dataset.hit)};
+  box.addEventListener('click',e=>fire(e.target));
+  box.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fire(e.target)}});
+  document.querySelectorAll('[data-w]').forEach(c=>{
+    c.setAttribute('role','button');c.setAttribute('tabindex','0');
+    const go2=()=>{const it=ALL[c.dataset.w];if(it)add(it.key)};
+    c.addEventListener('click',go2);
+    c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go2()}});
+  });
+})();
+
+/* ================= ЗАКАЗ ================= */
+const $=id=>document.getElementById(id);
+const VK_GROUP='https://vk.ru/club226482177', VK_CHAT='https://vk.me/club226482177';
+let cart={};try{cart=JSON.parse(localStorage.getItem('gradus_v5_cart')||'{}')}catch(e){cart={}}
+let note=localStorage.getItem('gradus_v5_note')||'';
+let manual=localStorage.getItem('gradus_v5_manual')||'';
+const save=()=>{localStorage.setItem('gradus_v5_cart',JSON.stringify(cart));localStorage.setItem('gradus_v5_note',note);localStorage.setItem('gradus_v5_manual',manual)};
+const total=()=>Object.entries(cart).reduce((s,[k,q])=>s+(ALL[k]?ALL[k].p*q:0),0);
+const count=()=>Object.values(cart).reduce((a,b)=>a+b,0);
+function add(k){if(!ALL[k])return;cart[k]=(cart[k]||0)+1;save();render();toast('Добавлено: '+ALL[k].n,'ok')}
+function setQ(k,d){cart[k]=(cart[k]||0)+d;if(cart[k]<=0)delete cart[k];save();render()}
+function clearAll(){cart={};save();render();toast('Список очищен')}
+function thumb(it){
+  const ch=chain(it);
+  return `<div class="th"><span>${it.e}</span><img src="${ch[0]}" data-srcs="${ch.join('|')}" data-i="1" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="NEXTIMG(this)"></div>`;
+}
+function orderText(){
+  const lines=Object.entries(cart).map(([k,q])=>{const it=ALL[k];return it?`• ${it.n}${it.w?' ('+it.w+')':''} × ${q} — ${money(it.p*q)}`:''}).filter(Boolean);
+  const parts=['Здравствуйте! Заказ из кафе Градус.'];
+  if(lines.length){parts.push('',...lines,'','Итого: '+money(total()))}
+  if(manual.trim())parts.push('','Заказ словами: '+manual.trim());
+  if(note.trim())parts.push('','Заметка: '+note.trim());
+  if(!lines.length&&!manual.trim())return null;
+  return parts.join('\n');
+}
+function render(){
+  const q=count(),t=total(),c=$('cc');
+  c.textContent=q;c.classList.toggle('show',q>0);
+  $('dList').innerHTML=q?Object.entries(cart).map(([k,n])=>{const it=ALL[k];if(!it)return'';
+    const kk=k.replace(/'/g,"\\'");
+    return `<div class="li">${thumb(it)}<div class="li-i"><div class="li-n">${it.n}</div><div class="li-p">${money(it.p*n)}</div></div>
+    <div class="qty"><button class="q" onclick="setQ('${kk}',-1)" aria-label="Убрать одну">−</button><span class="qn">${n}</span><button class="q" onclick="setQ('${kk}',1)" aria-label="Добавить одну">+</button></div></div>`}).join('')
+    :'<div class="empty"><div class="e">🧾</div><p>Список пуст</p><p style="font-size:.8rem;margin-top:8px">Это не мешает заказать — просто позвоните или напишите нам</p></div>';
+  $('dSum').textContent=money(t);
+  $('cartEmpty').style.display=q?'none':'flex';
+  $('cartFull').style.display=q?'block':'none';
+  $('oClear').style.display=q?'block':'none';
+  if(q){
+    $('oList').innerHTML=Object.entries(cart).map(([k,n])=>{const it=ALL[k];if(!it)return'';
+      return `<div class="or">${thumb(it)}<div class="n">${it.n}</div><div class="qq">${n} × ${money(it.p)}</div><div class="ss">${money(it.p*n)}</div></div>`}).join('');
+    $('oSum').textContent=money(t);
+  }
+  if(document.activeElement!==$('oNote'))$('oNote').value=note;
+  if(document.activeElement!==$('dNote'))$('dNote').value=note;
+  if(document.activeElement!==$('oManual'))$('oManual').value=manual;
+}
+$('oNote').addEventListener('input',e=>{note=e.target.value;$('dNote').value=note;save()});
+$('dNote').addEventListener('input',e=>{note=e.target.value;$('oNote').value=note;save()});
+$('oManual').addEventListener('input',e=>{manual=e.target.value;save()});
+$('copyBtn').onclick=()=>{
+  const t=orderText();
+  if(!t){toast('Опишите заказ словами или отметьте блюда в меню');return}
+  navigator.clipboard?.writeText(t).then(()=>toast('Заказ скопирован 📋','ok')).catch(()=>toast('Скопируйте текст из поля вручную'));
+};
+function sendVK(){
+  const t=orderText();
+  if(t&&navigator.clipboard){
+    navigator.clipboard.writeText(t).then(()=>toast('Текст заказа скопирован — вставьте в диалог ВК','vkt')).catch(()=>toast('Открываем ВКонтакте…','vkt'));
+  } else if(!t){toast('Открываем ВКонтакте — опишите заказ в сообщении','vkt')}
+  window.open(VK_CHAT,'_blank','noopener');
+}
+$('vkSend').onclick=sendVK;
+$('vkTop').onclick=sendVK;
+function openD(){$('drawer').classList.add('on');$('ov').classList.add('on');document.body.classList.add('lock')}
+function closeD(){$('drawer').classList.remove('on');$('ov').classList.remove('on');document.body.classList.remove('lock')}
+$('cartBtn').onclick=openD;$('dX').onclick=closeD;$('ov').onclick=closeD;
+$('dClear').onclick=clearAll;$('oClear').onclick=clearAll;
+$('toOrder').onclick=()=>{closeD();go('order')};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeD()});
+render();
+
+/* ================= НАВИГАЦИЯ ================= */
+function go(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('on'));
+  $(id).classList.add('on');
+  document.querySelectorAll('.links a').forEach(a=>a.classList.toggle('on',a.dataset.p===id));
+  $('links').classList.remove('on');$('burger').classList.remove('on');
+  window.scrollTo({top:0,behavior:'smooth'});setTimeout(reveal,60);
+}
+$('burger').onclick=()=>{$('burger').classList.toggle('on');$('links').classList.toggle('on')};
+$('themeBtn').onclick=function(){
+  const n=document.documentElement.getAttribute('data-theme')==='night';
+  if(n){document.documentElement.removeAttribute('data-theme');this.textContent='🌙'}
+  else{document.documentElement.setAttribute('data-theme','night');this.textContent='☀️'}
+  localStorage.setItem('gradus_v5_theme',n?'day':'night');
+};
+if(localStorage.getItem('gradus_v5_theme')==='night'){document.documentElement.setAttribute('data-theme','night');$('themeBtn').textContent='☀️'}
+addEventListener('scroll',()=>$('hdr').classList.toggle('mini',scrollY>40),{passive:true});
+let tT;function toast(m,kind){const el=$('toast');el.textContent=m;el.className='on'+(kind?' '+kind:'');clearTimeout(tT);tT=setTimeout(()=>el.className='',2600)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{threshold:.1});
+function reveal(){document.querySelectorAll('.rv:not(.vis)').forEach(e=>io.observe(e))}
+reveal();
+document.querySelectorAll('.qa').forEach(qa=>{
+  const b=qa.querySelector('button'),a=qa.querySelector('.ans');
+  b.onclick=()=>{const o=qa.classList.contains('open');
+    document.querySelectorAll('.qa').forEach(x=>{x.classList.remove('open');x.querySelector('.ans').style.maxHeight='0'});
+    if(!o){qa.classList.add('open');a.style.maxHeight=a.scrollHeight+'px'}};
+});
+
+/* ================= СНЕГ ================= */
+function makeSnow(cv,base){
+  const cx=cv.getContext('2d');
+  let W=0,H=0,D=1,fl=[],raf=null,on=false,last=0,t=0;
+  const dot=(()=>{const s=32,c=document.createElement('canvas');c.width=c.height=s;const g=c.getContext('2d');
+    const r=g.createRadialGradient(s/2,s/2,0,s/2,s/2,s/2);
+    r.addColorStop(0,'rgba(255,255,255,1)');r.addColorStop(.34,'rgba(255,255,255,.92)');r.addColorStop(1,'rgba(255,255,255,0)');
+    g.fillStyle=r;g.fillRect(0,0,s,s);return c})();
+  const star=(()=>{const s=44,c=document.createElement('canvas');c.width=c.height=s;const g=c.getContext('2d');const h=s/2;
+    g.strokeStyle='rgba(255,255,255,.95)';g.lineWidth=s*.05;g.lineCap='round';
+    for(let i=0;i<6;i++){const a=i*Math.PI/3;
+      g.beginPath();g.moveTo(h,h);g.lineTo(h+Math.cos(a)*h*.84,h+Math.sin(a)*h*.84);g.stroke();
+      const bx=h+Math.cos(a)*h*.54,by=h+Math.sin(a)*h*.54;
+      [-1,1].forEach(sg=>{const ba=a+sg*Math.PI/4;g.beginPath();g.moveTo(bx,by);g.lineTo(bx+Math.cos(ba)*h*.25,by+Math.sin(ba)*h*.25);g.stroke()})}
+    return c})();
+  function gen(){
+    const n=Math.max(base.min,Math.min(base.max,Math.round(W*H/base.den)));fl=[];
+    for(let i=0;i<n;i++){const d=Math.random();
+      fl.push({x:Math.random()*W,y:Math.random()*H,d,r:1.2+d*3.6,vy:(15+d*48)*base.sp,
+        sw:6+d*24,ph:Math.random()*6.28,ps:.5+Math.random()*1.1,rot:Math.random()*6.28,vr:(Math.random()-.5)*1.2,
+        a:(.3+d*.6)*base.al,st:d>.82&&Math.random()<.55})}
+  }
+  function size(){
+    D=Math.min(window.devicePixelRatio||1,2);
+    W=window.innerWidth;H=window.innerHeight;
+    cv.width=Math.max(1,Math.round(W*D));cv.height=Math.max(1,Math.round(H*D));
+    cv.style.width=W+'px';cv.style.height=H+'px';
+    cx.setTransform(D,0,0,D,0,0);gen();
+  }
+  function frame(now){
+    if(!on)return;
+    const dt=Math.min((now-last)/1000,.05);last=now;t+=dt;
+    cx.clearRect(0,0,W,H);
+    const wind=Math.sin(t*.22)*18+Math.sin(t*.07)*11;
+    for(const f of fl){
+      f.ph+=f.ps*dt;f.y+=f.vy*dt;f.x+=(Math.sin(f.ph)*f.sw*.5+wind*(.35+f.d))*dt;f.rot+=f.vr*dt;
+      if(f.y>H+16){f.y=-16;f.x=Math.random()*W}
+      if(f.x<-20)f.x=W+16;else if(f.x>W+20)f.x=-16;
+      cx.globalAlpha=f.a;
+      if(f.st){cx.save();cx.translate(f.x,f.y);cx.rotate(f.rot);const s=f.r*3;cx.drawImage(star,-s/2,-s/2,s,s);cx.restore()}
+      else{const s=f.r*2.7;cx.drawImage(dot,f.x-s/2,f.y-s/2,s,s)}
+    }
+    cx.globalAlpha=1;raf=requestAnimationFrame(frame);
+  }
+  return{
+    start(){if(on)return;size();on=true;last=performance.now();raf=requestAnimationFrame(frame)},
+    stop(){on=false;if(raf)cancelAnimationFrame(raf);raf=null;cx.clearRect(0,0,W,H)},
+    resize(){if(on)size()},
+    get on(){return on}
+  };
+}
+const Snow=makeSnow($('snow'),{den:11000,min:70,max:300,sp:1,al:1});
+const ISnow=makeSnow($('introSnow'),{den:16000,min:40,max:130,sp:.85,al:.85});
+const snowBtn=$('snowBtn');
+function setSnow(v){
+  if(v){Snow.start();snowBtn.classList.add('ice');snowBtn.classList.remove('off');snowBtn.title='Снег: включён'}
+  else{Snow.stop();snowBtn.classList.remove('ice');snowBtn.classList.add('off');snowBtn.title='Снег: выключен'}
+  snowBtn.setAttribute('aria-pressed',String(v));
+  localStorage.setItem('gradus_v5_snow',v?'1':'0');
+}
+snowBtn.onclick=()=>{const v=!Snow.on;setSnow(v);toast(v?'Снег включён ❄️':'Снег выключен')};
+setSnow(localStorage.getItem('gradus_v5_snow')!=='0');
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{Snow.resize();ISnow.resize()},140)});
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden){if(Snow.on){Snow.stop();Snow._was=true}}
+  else if(Snow._was){Snow._was=false;Snow.start()}
+});
+
+/* ================= HERO ================= */
+(function(){
+  const img=$('heroPh');
+  const own=PHOTOS['__hero'];
+  const list=own?[own,...HERO]:HERO;
+  let i=0;
+  img.onload=()=>img.classList.add('ok');
+  img.onerror=()=>{i++;if(i<list.length)img.src=list[i];else img.remove()};
+  img.src=list[0];
+})();
+
+/* ================= ИНТРО ================= */
+(function(){
+  const w=$('intro');let done=false;ISnow.start();
+  function fin(){if(done)return;done=true;ISnow.stop();w.classList.add('gone');document.body.classList.remove('lock');setTimeout(()=>w.remove(),1000)}
+  setTimeout(fin,3800);$('skip').onclick=fin;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)setTimeout(fin,250);
+})();
+</script>
+</body>
+</html>
